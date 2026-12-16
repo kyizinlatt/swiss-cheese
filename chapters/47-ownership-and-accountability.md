@@ -27,7 +27,7 @@ Social psychology မှာ **diffusion of responsibility** လို့ ခေ�
 
 "တခြားလူ လုပ်ပေးမှာပါ" ဆိုတဲ့ ယူဆချက်က တာဝန်ကို ပါးသွားစေတယ်။
 
-(ဒီ သုတေသနနဲ့ ဆက်စပ်ပြီး မကြာခဏ ပြောကြတဲ့ 1964 Kitty Genovese ဖြစ်ရပ် — "သက်သေ ၃၈ ယောက် ဘာမှ မလုပ်" ဆိုတာ — 2016 မှာ New York Times ကိုယ်တိုင်က သက်သေ အရေအတွက်နဲ့ သူတို့ သိမြင်ခဲ့တာကို "grossly exaggerated" လို့ ပြန်ဝန်ခံခဲ့တဲ့ **အငြင်းပွားဖွယ် ဇာတ်လမ်း** ပါ။ ဒါကြောင့် ဒီမှာ စမ်းသပ်ချက်ကိုပဲ ကိုးကားတယ်။)
+(ဒီ သုတေသနနဲ့ ဆက်စပ်ပြီး မကြာခဏ ပြောကြတဲ့ 1964 Kitty Genovese ဖြစ်ရပ် — "သက်သေ ၃၈ ယောက် ဘာမှ မလုပ်" ဆိုတာ — 2016 မှာ New York Times ကိုယ်တိုင်က သက်သေ အရေအတွက်နဲ့ သူတို့ သိမြင်ခဲ့တာကို "grossly exaggerated" လို့ ပြန်ဝန်ခံခဲ့တဲ့ **အငြင်းပွားဖွယ် ဇာတ်လမ်း** ပါ။ ဒါကြောင့် ဒီမှာ စမ်းသပ်ချက်ကိုပဲ ကိုးကားတယ်။ အခန်း ၁ မှာ ပြောခဲ့သလို လက်တွေ့ CCTV ကို လေ့လာတဲ့ Philpot တို့ (2019) က အများပြည်သူ ပဋိပက္ခ အများစုမှာ တစ်ယောက်ယောက် ဝင်ကူတာ တွေ့တယ် — ဒါကြောင့် ဒီ အကျိုးသက်ရောက်မှုကို "လူ ဘယ်တော့မှ မကူ" လို့ မချဲ့သင့်ပါ။ ဒါပေမဲ့ alert channel လို "တစ်ယောက်ယောက် လုပ်မှာပဲ" လို့ ယူဆရလွယ်တဲ့ အခြေအနေမှာ သတိထားစရာပါ။)
 
 Software မှာ အလားတူ ပုံစံ —
 
@@ -179,5 +179,6 @@ One-man team မှာ ownership က ရှင်းပေမဲ့ **"future me
 - Darley, J. M. & Latané, B. (1968). [Bystander intervention in emergencies: diffusion of responsibility](https://pubmed.ncbi.nlm.nih.gov/5645600). *Journal of Personality and Social Psychology*, 8(4), 377–383. ရာခိုင်နှုန်းများကို [Wikipedia: Diffusion of responsibility](https://en.wikipedia.org/wiki/Diffused_responsibility) က အကျဉ်းချုပ်အတိုင်း ဖော်ပြ။
 - Wikipedia. [Murder of Kitty Genovese](https://en.wikipedia.org/wiki/Murder_of_Kitty_Genovese) — NYT 2016 ပြန်လည်ပြင်ဆင်ချက်။
 - AHRQ PSNet. [In Conversation With… Sidney Dekker](https://psnet.ahrq.gov/perspective/conversation-sidney-dekker-ma-msc-phd).
+- Philpot, R. et al. (2019). [Would I be helped? Cross-national CCTV footage shows that intervention is the norm in public conflicts](https://doi.org/10.1037/amp0000469). *American Psychologist*.
 - GitLab Handbook. [Directly Responsible Individuals (DRI)](https://handbook.gitlab.com/handbook/people-group/directly-responsible-individuals/).
 - GitHub Docs. [About code owners](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-code-owners).
