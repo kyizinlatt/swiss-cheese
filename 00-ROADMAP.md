@@ -22,7 +22,7 @@
 11. One-way door vs two-way door ဆုံးဖြတ်ချက်များ (Bezos) ✅ [အခန်း ၁၁](chapters/11-one-way-and-two-way-doors.md)
 12. Red team / devil's advocate / "disagree and commit" ✅ [အခန်း ၁၂](chapters/12-red-team-and-disagree-and-commit.md)
 13. Requirements မှားခြင်း: လူက တောင်းတာ ≠ လိုချင်တာ (spec ambiguity) ✅ [အခန်း ၁၃](chapters/13-requirements-and-ambiguity.md)
-14. Scope creep နဲ့ "prior art" ရှာခြင်း: ရှိပြီးသားကို ထပ်မဆောက်ခြင်း
+14. Scope creep နဲ့ "prior art" ရှာခြင်း: ရှိပြီးသားကို ထပ်မဆောက်ခြင်း ✅ [အခန်း ၁၄](chapters/14-scope-creep-and-prior-art.md)
 
 ## Part C: တည်ဆောက်နေစဉ် (human + code agent)
 15. Small batches / trunk-based development / feature flags
