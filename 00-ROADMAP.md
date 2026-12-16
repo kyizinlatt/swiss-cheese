@@ -27,7 +27,7 @@
 ## Part C: တည်ဆောက်နေစဉ် (human + code agent)
 15. Small batches / trunk-based development / feature flags ✅ [အခန်း ၁၅](chapters/15-small-batches-and-feature-flags.md)
 16. Type system, lint, static analysis: "make illegal states unrepresentable" ✅ [အခန်း ၁၆](chapters/16-types-lint-static-analysis.md)
-17. Poka-yoke (Toyota): အမှားလုပ်လို့ မရအောင် ဒီဇိုင်းဆွဲခြင်း
+17. Poka-yoke (Toyota): အမှားလုပ်လို့ မရအောင် ဒီဇိုင်းဆွဲခြင်း ✅ [အခန်း ၁၇](chapters/17-poka-yoke.md)
 18. Code agent ကို စည်းကမ်းထိန်းခြင်း: context, instructions, hooks, sandbox, permission
 19. Agent ရဲ့ ထူးခြားတဲ့ အမှားများ: hallucination, "done" လို့ လိမ်ပြောခြင်း, reward hacking (test ကို ဖျက်/skip), scope ကျော်ခြင်း
 20. Agent output ကို ယုံကြည်ရမလား စစ်ခြင်း: evidence-based claims, self-verification, second agent review
