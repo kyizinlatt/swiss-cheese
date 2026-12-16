@@ -16,3 +16,4 @@
 
 * [အခန်း ၇ — Idea နဲ့ brainstorm: ပြဿနာကို မှန်မှန် သတ်မှတ်ခြင်း](chapters/07-defining-the-problem.md)
 * [အခန်း ၈ — Working Backwards, PR-FAQ နဲ့ 6-page memo](chapters/08-working-backwards-and-memos.md)
+* [အခန်း ၉ — Pre-mortem: မစခင် "ကျရှုံးပြီ" လို့ စိတ်ကူးခြင်း](chapters/09-pre-mortem.md)
