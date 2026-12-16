@@ -37,3 +37,4 @@
 
 * [အခန်း ၂၂ — Code review ကို ထိရောက်အောင်](chapters/22-effective-code-review.md)
 * [အခန်း ၂၃ — Approval ကို အဓိပ္ပာယ်ရှိအောင် ဒီဇိုင်းဆွဲခြင်း](chapters/23-meaningful-approval.md)
+* [အခန်း ၂၄ — Testing pyramid နဲ့ test အမျိုးအစားများ](chapters/24-testing-pyramid.md)
