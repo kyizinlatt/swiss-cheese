@@ -10,3 +10,4 @@
 * [အခန်း ၃ — လူ့ဦးနှောက်ရဲ့ အားနည်းချက်များ](chapters/03-cognitive-biases.md)
 * [အခန်း ၄ — အမှား အမျိုးအစားများ](chapters/04-types-of-error.md)
 * [အခန်း ၅ — Safety-II: ဘာလို့ နေ့တိုင်း အဆင်ပြေနေလဲ](chapters/05-safety-ii-and-resilience.md)
+* [အခန်း ၆ — တခြား လုပ်ငန်းတွေက သင်ခန်းစာ](chapters/06-lessons-from-other-industries.md)
