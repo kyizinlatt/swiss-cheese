@@ -6,3 +6,4 @@
 ## အပိုင်း (က) — အုတ်မြစ်: ဘာလို့ မှားတာလဲ
 
 * [အခန်း ၁ — လူက approve လုပ်ပေမဲ့ ဘာလို့ လွတ်သွားလဲ](chapters/01-why-approval-misses-mistakes.md)
+* [အခန်း ၂ — Swiss cheese model နဲ့ defense in depth](chapters/02-swiss-cheese-and-defense-in-depth.md)
