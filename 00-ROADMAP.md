@@ -40,7 +40,7 @@
 25. Automated gates: CI, required checks, branch protection, merge queue ✅ [အခန်း ၂၅](chapters/25-automated-gates.md)
 26. AI reviewer များ (CodeRabbit, Copilot review, Claude review) ရဲ့ အားသာချက်/ကန့်သတ်ချက် ✅ [အခန်း ၂၆](chapters/26-ai-reviewers.md)
 27. Security review: SAST, dependency scan, secret scan, threat modeling (STRIDE) ✅ [အခန်း ၂၇](chapters/27-security-review.md)
-28. Database / migration အန္တရာယ်: expand-contract, backward-compatible migration, backup စစ်ခြင်း
+28. Database / migration အန္တရာယ်: expand-contract, backward-compatible migration, backup စစ်ခြင်း ✅ [အခန်း ၂၈](chapters/28-database-migrations.md)
 
 ## Part E: ထုတ်လွှတ်ခြင်းနဲ့ production
 29. Deploy pipeline: staging, canary, blue-green, progressive rollout

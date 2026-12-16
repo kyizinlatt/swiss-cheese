@@ -41,3 +41,4 @@
 * [အခန်း ၂၅ — Automated gates: CI, required checks, branch protection, merge queue](chapters/25-automated-gates.md)
 * [အခန်း ၂၆ — AI reviewer များ: အားသာချက်နဲ့ ကန့်သတ်ချက်](chapters/26-ai-reviewers.md)
 * [အခန်း ၂၇ — Security review: SAST, dependency, secret scan, threat modeling](chapters/27-security-review.md)
+* [အခန်း ၂၈ — Database နဲ့ migration အန္တရာယ်](chapters/28-database-migrations.md)
