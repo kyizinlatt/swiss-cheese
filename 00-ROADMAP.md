@@ -49,7 +49,7 @@
 32. Config နဲ့ secret အမှားများ (outage အများစုရဲ့ အကြောင်းရင်း) ✅ [အခန်း ၃၂](chapters/32-config-and-secret-errors.md)
 33. Change management: change freeze, change advisory board (CAB) ရဲ့ အားနည်းချက် ✅ [အခန်း ၃၃](chapters/33-change-management.md)
 34. Observability: logs, metrics, traces, alerts, SLO / error budget ✅ [အခန်း ၃၄](chapters/34-observability-and-slos.md)
-35. Data ကို ကာကွယ်ခြင်း: soft delete, audit log, point-in-time recovery, "irreversible action" ထိန်းချုပ်ခြင်း
+35. Data ကို ကာကွယ်ခြင်း: soft delete, audit log, point-in-time recovery, "irreversible action" ထိန်းချုပ်ခြင်း ✅ [အခန်း ၃၅](chapters/35-protecting-data.md)
 
 ## Part F: မှားသွားပြီးနောက်
 36. Incident response: on-call, incident commander, runbook

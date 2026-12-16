@@ -51,3 +51,4 @@
 * [အခန်း ၃၂ — Config နဲ့ secret အမှားများ](chapters/32-config-and-secret-errors.md)
 * [အခန်း ၃၃ — Change management: change freeze နဲ့ CAB ရဲ့ အားနည်းချက်](chapters/33-change-management.md)
 * [အခန်း ၃၄ — Observability: logs, metrics, traces, alerts, SLO နဲ့ error budget](chapters/34-observability-and-slos.md)
+* [အခန်း ၃၅ — Data ကို ကာကွယ်ခြင်း: soft delete, audit log, PITR](chapters/35-protecting-data.md)
