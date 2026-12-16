@@ -15,7 +15,7 @@
 6. တခြားလုပ်ငန်းတွေက သင်ခန်းစာ: လေကြောင်း (checklist, CRM), ဆေးရုံ (WHO surgical checklist), နျူကလီယာ, ရထား (pointing and calling) ✅ [အခန်း ၆](chapters/06-lessons-from-other-industries.md)
 
 ## Part B: အလုပ်မစခင် (idea မှ plan ထိ)
-7. Idea / brainstorm: ပြဿနာကို မှန်မှန် သတ်မှတ်ခြင်း၊ "ဘာကို မဆောက်ရမလဲ"
+7. Idea / brainstorm: ပြဿနာကို မှန်မှန် သတ်မှတ်ခြင်း၊ "ဘာကို မဆောက်ရမလဲ" ✅ [အခန်း ၇](chapters/07-defining-the-problem.md)
 8. Working Backwards / PR-FAQ (Amazon), 6-page memo
 9. Pre-mortem (Gary Klein): မစခင် "ကျရှုံးသွားပြီ" လို့ စိတ်ကူးခြင်း
 10. Design doc / RFC review (Google, Uber, Stripe) နဲ့ ADR (Architecture Decision Record)
