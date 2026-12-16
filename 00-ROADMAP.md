@@ -10,7 +10,7 @@
 1. လူက approve လုပ်ပေမဲ့ ဘာလို့ လွတ်သွားလဲ (automation bias, rubber-stamp, absence error, diffusion of responsibility) ✅ [အခန်း ၁](chapters/01-why-approval-misses-mistakes.md)
 2. Swiss cheese model နဲ့ defense in depth (အလွှာ ထပ်ခြင်း) ✅ [အခန်း ၂](chapters/02-swiss-cheese-and-defense-in-depth.md)
 3. လူ့ဦးနှောက်ရဲ့ အားနည်းချက်များ (cognitive bias: confirmation bias, sunk cost, overconfidence, fatigue) ✅ [အခန်း ၃](chapters/03-cognitive-biases.md)
-4. အမှား အမျိုးအစားများ (slip / lapse / mistake / violation; reversible vs irreversible; blast radius)
+4. အမှား အမျိုးအစားများ (slip / lapse / mistake / violation; reversible vs irreversible; blast radius) ✅ [အခန်း ၄](chapters/04-types-of-error.md)
 5. "Safety-II" အမြင်: အမှားမရှိတာထက် အောင်မြင်တာကို နားလည်ခြင်း၊ resilience engineering
 6. တခြားလုပ်ငန်းတွေက သင်ခန်းစာ: လေကြောင်း (checklist, CRM), ဆေးရုံ (WHO surgical checklist), နျူကလီယာ, ရထား (pointing and calling)
 

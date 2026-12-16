@@ -8,3 +8,4 @@
 * [အခန်း ၁ — လူက approve လုပ်ပေမဲ့ ဘာလို့ လွတ်သွားလဲ](chapters/01-why-approval-misses-mistakes.md)
 * [အခန်း ၂ — Swiss cheese model နဲ့ defense in depth](chapters/02-swiss-cheese-and-defense-in-depth.md)
 * [အခန်း ၃ — လူ့ဦးနှောက်ရဲ့ အားနည်းချက်များ](chapters/03-cognitive-biases.md)
+* [အခန်း ၄ — အမှား အမျိုးအစားများ](chapters/04-types-of-error.md)
