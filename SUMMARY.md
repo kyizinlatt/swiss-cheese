@@ -46,3 +46,4 @@
 ## အပိုင်း (င) — ထုတ်လွှတ်ခြင်းနဲ့ production
 
 * [အခန်း ၂၉ — Deploy pipeline: staging, canary, blue-green, progressive rollout](chapters/29-deploy-pipeline.md)
+* [အခန်း ၃၀ — Feature flags နဲ့ kill switch](chapters/30-feature-flags-and-kill-switches.md)

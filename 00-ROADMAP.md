@@ -44,7 +44,7 @@
 
 ## Part E: ထုတ်လွှတ်ခြင်းနဲ့ production
 29. Deploy pipeline: staging, canary, blue-green, progressive rollout ✅ [အခန်း ၂၉](chapters/29-deploy-pipeline.md)
-30. Feature flags နဲ့ kill switch
+30. Feature flags နဲ့ kill switch ✅ [အခန်း ၃၀](chapters/30-feature-flags-and-kill-switches.md)
 31. Rollback / roll-forward: "၅ မိနစ်နဲ့ ပြန်ရုတ်လို့ရလား"
 32. Config နဲ့ secret အမှားများ (outage အများစုရဲ့ အကြောင်းရင်း)
 33. Change management: change freeze, change advisory board (CAB) ရဲ့ အားနည်းချက်
