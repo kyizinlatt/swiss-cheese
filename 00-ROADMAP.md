@@ -11,7 +11,7 @@
 2. Swiss cheese model နဲ့ defense in depth (အလွှာ ထပ်ခြင်း) ✅ [အခန်း ၂](chapters/02-swiss-cheese-and-defense-in-depth.md)
 3. လူ့ဦးနှောက်ရဲ့ အားနည်းချက်များ (cognitive bias: confirmation bias, sunk cost, overconfidence, fatigue) ✅ [အခန်း ၃](chapters/03-cognitive-biases.md)
 4. အမှား အမျိုးအစားများ (slip / lapse / mistake / violation; reversible vs irreversible; blast radius) ✅ [အခန်း ၄](chapters/04-types-of-error.md)
-5. "Safety-II" အမြင်: အမှားမရှိတာထက် အောင်မြင်တာကို နားလည်ခြင်း၊ resilience engineering
+5. "Safety-II" အမြင်: အမှားမရှိတာထက် အောင်မြင်တာကို နားလည်ခြင်း၊ resilience engineering ✅ [အခန်း ၅](chapters/05-safety-ii-and-resilience.md)
 6. တခြားလုပ်ငန်းတွေက သင်ခန်းစာ: လေကြောင်း (checklist, CRM), ဆေးရုံ (WHO surgical checklist), နျူကလီယာ, ရထား (pointing and calling)
 
 ## Part B: အလုပ်မစခင် (idea မှ plan ထိ)

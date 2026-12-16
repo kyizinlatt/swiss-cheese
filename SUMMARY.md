@@ -9,3 +9,4 @@
 * [အခန်း ၂ — Swiss cheese model နဲ့ defense in depth](chapters/02-swiss-cheese-and-defense-in-depth.md)
 * [အခန်း ၃ — လူ့ဦးနှောက်ရဲ့ အားနည်းချက်များ](chapters/03-cognitive-biases.md)
 * [အခန်း ၄ — အမှား အမျိုးအစားများ](chapters/04-types-of-error.md)
+* [အခန်း ၅ — Safety-II: ဘာလို့ နေ့တိုင်း အဆင်ပြေနေလဲ](chapters/05-safety-ii-and-resilience.md)
