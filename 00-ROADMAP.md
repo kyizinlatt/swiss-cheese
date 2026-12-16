@@ -59,7 +59,7 @@
 40. ကျော်ကြားတဲ့ incident case studies (Knight Capital, GitLab DB delete, AWS S3 2017, CrowdStrike 2024, Cloudflare) ✅ [အခန်း ၄၀](chapters/40-incident-case-studies.md)
 
 ## Part G: Rule တွေ ကိုယ်တိုင်
-41. Rule တွေ ဘာလို့ ပျက်လဲ: rule အများကြီး, ဆန့်ကျင်နေတဲ့ rule, rule drift, ဘယ်သူမှ မဖတ်တဲ့ rule
+41. Rule တွေ ဘာလို့ ပျက်လဲ: rule အများကြီး, ဆန့်ကျင်နေတဲ့ rule, rule drift, ဘယ်သူမှ မဖတ်တဲ့ rule ✅ [အခန်း ၄၁](chapters/41-why-rules-fail.md)
 42. Rule vs guardrail vs automation: "စာနဲ့ ရေးထားတာ" နဲ့ "စက်က တားတာ" ကွာခြားချက်
 43. Normalization of deviance (Challenger): rule ကို တဖြည်းဖြည်း ချိုးလာခြင်း
 44. Rule ကို ဘယ်လို ဖယ်ရှားမလဲ (rule debt)

@@ -60,3 +60,7 @@
 * [အခန်း ၃၈ — Near-miss reporting: မဖြစ်ခဲ့ပေမဲ့ နီးခဲ့တာကို မှတ်ခြင်း](chapters/38-near-miss-reporting.md)
 * [အခန်း ၃၉ — သင်ခန်းစာကို စနစ်ထဲ ပြန်ထည့်ခြင်း: rule vs automation vs design](chapters/39-feeding-lessons-back.md)
 * [အခန်း ၄၀ — ကျော်ကြားတဲ့ incident case studies](chapters/40-incident-case-studies.md)
+
+## အပိုင်း (ဆ) — Rule တွေ ကိုယ်တိုင်
+
+* [အခန်း ၄၁ — Rule တွေ ဘာလို့ ပျက်လဲ](chapters/41-why-rules-fail.md)
