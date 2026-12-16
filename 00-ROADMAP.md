@@ -39,7 +39,7 @@
 24. Testing pyramid: unit / integration / e2e / contract / property-based / mutation testing ✅ [အခန်း ၂၄](chapters/24-testing-pyramid.md)
 25. Automated gates: CI, required checks, branch protection, merge queue ✅ [အခန်း ၂၅](chapters/25-automated-gates.md)
 26. AI reviewer များ (CodeRabbit, Copilot review, Claude review) ရဲ့ အားသာချက်/ကန့်သတ်ချက် ✅ [အခန်း ၂၆](chapters/26-ai-reviewers.md)
-27. Security review: SAST, dependency scan, secret scan, threat modeling (STRIDE)
+27. Security review: SAST, dependency scan, secret scan, threat modeling (STRIDE) ✅ [အခန်း ၂၇](chapters/27-security-review.md)
 28. Database / migration အန္တရာယ်: expand-contract, backward-compatible migration, backup စစ်ခြင်း
 
 ## Part E: ထုတ်လွှတ်ခြင်းနဲ့ production

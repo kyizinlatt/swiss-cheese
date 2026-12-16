@@ -40,3 +40,4 @@
 * [အခန်း ၂၄ — Testing pyramid နဲ့ test အမျိုးအစားများ](chapters/24-testing-pyramid.md)
 * [အခန်း ၂၅ — Automated gates: CI, required checks, branch protection, merge queue](chapters/25-automated-gates.md)
 * [အခန်း ၂၆ — AI reviewer များ: အားသာချက်နဲ့ ကန့်သတ်ချက်](chapters/26-ai-reviewers.md)
+* [အခန်း ၂၇ — Security review: SAST, dependency, secret scan, threat modeling](chapters/27-security-review.md)
