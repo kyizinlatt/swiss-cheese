@@ -81,3 +81,4 @@
 * [အခန်း ၅၀ — Big company vs startup vs one-man team: ဘယ်ဟာ ယူသင့်၊ ဘယ်ဟာ မယူသင့်](chapters/50-what-to-adopt-by-scale.md)
 * [အခန်း ၅၁ — One-man team + AI agents: ဒုတိယလူ ကို ဖန်တီးခြင်း](chapters/51-one-man-team-second-person.md)
 * [အခန်း ၅၂ — Cost of safety: ကာကွယ်မှု များလွန်းရင်လည်း အမှားဖြစ်တယ်](chapters/52-cost-of-safety.md)
+* [အခန်း ၅၃ — လက်ရှိ rule များ (global AGENTS.md + NoLa) နဲ့ နှိုင်းယှဉ်ခြင်း](chapters/53-comparing-with-current-rules.md)
