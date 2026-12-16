@@ -1,0 +1,77 @@
+# အမှားကာကွယ်ခြင်း: အစကနေ အဆုံးထိ (လမ်းကြောင်း v2)
+
+> ကော်ပိုရေးရှင်းကြီးတွေနဲ့ one-man team တွေ အမှားကို ဘယ်လို ကာကွယ်ကြလဲ။
+> အထူးသဖြင့် "လူက approve လုပ်ပေမဲ့ မသိလိုက်ဘဲ မှားသွားတာ" ကို။
+> Topic တစ်ခုချင်း ဆွေးနွေးပြီး ဒီ repo မှာ ဖိုင်တစ်ခုစီ မှတ်မယ်။
+> လက်ရှိ rule တွေ (global AGENTS.md, NoLa) နဲ့ နှိုင်းယှဉ်တာ Part G မှာမှ လုပ်မယ်။
+
+## Part A: အုတ်မြစ် (ဘာလို့ မှားတာလဲ)
+1. လူက approve လုပ်ပေမဲ့ ဘာလို့ လွတ်သွားလဲ (automation bias, rubber-stamp, absence error, diffusion of responsibility) ✅ ဆွေးနွေးပြီး
+2. Swiss cheese model နဲ့ defense in depth (အလွှာ ထပ်ခြင်း)
+3. လူ့ဦးနှောက်ရဲ့ အားနည်းချက်များ (cognitive bias: confirmation bias, sunk cost, overconfidence, fatigue)
+4. အမှား အမျိုးအစားများ (slip / lapse / mistake / violation; reversible vs irreversible; blast radius)
+5. "Safety-II" အမြင်: အမှားမရှိတာထက် အောင်မြင်တာကို နားလည်ခြင်း၊ resilience engineering
+6. တခြားလုပ်ငန်းတွေက သင်ခန်းစာ: လေကြောင်း (checklist, CRM), ဆေးရုံ (WHO surgical checklist), နျူကလီယာ, ရထား (pointing and calling)
+
+## Part B: အလုပ်မစခင် (idea မှ plan ထိ)
+7. Idea / brainstorm: ပြဿနာကို မှန်မှန် သတ်မှတ်ခြင်း၊ "ဘာကို မဆောက်ရမလဲ"
+8. Working Backwards / PR-FAQ (Amazon), 6-page memo
+9. Pre-mortem (Gary Klein): မစခင် "ကျရှုံးသွားပြီ" လို့ စိတ်ကူးခြင်း
+10. Design doc / RFC review (Google, Uber, Stripe) နဲ့ ADR (Architecture Decision Record)
+11. One-way door vs two-way door ဆုံးဖြတ်ချက်များ (Bezos)
+12. Red team / devil's advocate / "disagree and commit"
+13. Requirements မှားခြင်း: လူက တောင်းတာ ≠ လိုချင်တာ (spec ambiguity)
+14. Scope creep နဲ့ "prior art" ရှာခြင်း: ရှိပြီးသားကို ထပ်မဆောက်ခြင်း
+
+## Part C: တည်ဆောက်နေစဉ် (human + code agent)
+15. Small batches / trunk-based development / feature flags
+16. Type system, lint, static analysis: "make illegal states unrepresentable"
+17. Poka-yoke (Toyota): အမှားလုပ်လို့ မရအောင် ဒီဇိုင်းဆွဲခြင်း
+18. Code agent ကို စည်းကမ်းထိန်းခြင်း: context, instructions, hooks, sandbox, permission
+19. Agent ရဲ့ ထူးခြားတဲ့ အမှားများ: hallucination, "done" လို့ လိမ်ပြောခြင်း, reward hacking (test ကို ဖျက်/skip), scope ကျော်ခြင်း
+20. Agent output ကို ယုံကြည်ရမလား စစ်ခြင်း: evidence-based claims, self-verification, second agent review
+21. Pair programming / mob programming
+
+## Part D: စစ်ဆေးခြင်း (review, test, gate)
+22. Code review ကို ထိရောက်အောင်: PR size, checklist, reviewer ရွေးခြင်း, CODEOWNERS
+23. Approval ကို အဓိပ္ပာယ်ရှိအောင် ဒီဇိုင်းဆွဲခြင်း: approval fatigue, "what am I approving" summary, two-person rule
+24. Testing pyramid: unit / integration / e2e / contract / property-based / mutation testing
+25. Automated gates: CI, required checks, branch protection, merge queue
+26. AI reviewer များ (CodeRabbit, Copilot review, Claude review) ရဲ့ အားသာချက်/ကန့်သတ်ချက်
+27. Security review: SAST, dependency scan, secret scan, threat modeling (STRIDE)
+28. Database / migration အန္တရာယ်: expand-contract, backward-compatible migration, backup စစ်ခြင်း
+
+## Part E: ထုတ်လွှတ်ခြင်းနဲ့ production
+29. Deploy pipeline: staging, canary, blue-green, progressive rollout
+30. Feature flags နဲ့ kill switch
+31. Rollback / roll-forward: "၅ မိနစ်နဲ့ ပြန်ရုတ်လို့ရလား"
+32. Config နဲ့ secret အမှားများ (outage အများစုရဲ့ အကြောင်းရင်း)
+33. Change management: change freeze, change advisory board (CAB) ရဲ့ အားနည်းချက်
+34. Observability: logs, metrics, traces, alerts, SLO / error budget
+35. Data ကို ကာကွယ်ခြင်း: soft delete, audit log, point-in-time recovery, "irreversible action" ထိန်းချုပ်ခြင်း
+
+## Part F: မှားသွားပြီးနောက်
+36. Incident response: on-call, incident commander, runbook
+37. Blameless postmortem (Google SRE, Etsy) နဲ့ "5 whys" ရဲ့ ကန့်သတ်ချက်
+38. Near-miss reporting: မဖြစ်ခဲ့ပေမဲ့ နီးခဲ့တာကို မှတ်ခြင်း
+39. သင်ခန်းစာကို စနစ်ထဲ ပြန်ထည့်ခြင်း: rule အသစ် vs automation vs design ပြောင်းခြင်း
+40. ကျော်ကြားတဲ့ incident case studies (Knight Capital, GitLab DB delete, AWS S3 2017, CrowdStrike 2024, Cloudflare)
+
+## Part G: Rule တွေ ကိုယ်တိုင်
+41. Rule တွေ ဘာလို့ ပျက်လဲ: rule အများကြီး, ဆန့်ကျင်နေတဲ့ rule, rule drift, ဘယ်သူမှ မဖတ်တဲ့ rule
+42. Rule vs guardrail vs automation: "စာနဲ့ ရေးထားတာ" နဲ့ "စက်က တားတာ" ကွာခြားချက်
+43. Normalization of deviance (Challenger): rule ကို တဖြည်းဖြည်း ချိုးလာခြင်း
+44. Rule ကို ဘယ်လို ဖယ်ရှားမလဲ (rule debt)
+45. Documentation ကို အသက်ရှင်အောင် ထားခြင်း: SSOT, docs-as-code
+
+## Part H: လူ၊ အဖွဲ့၊ ယဉ်ကျေးမှု
+46. Psychological safety: အမှားကို ပြောရဲတဲ့ ယဉ်ကျေးမှု
+47. Ownership နဲ့ accountability (RACI, DRI)
+48. ပင်ပန်းမှု၊ အချိန်ဖိအား၊ "hero culture" ရဲ့ အန္တရာယ်
+49. Onboarding နဲ့ tribal knowledge
+
+## Part I: နှိုင်းယှဉ်ခြင်း
+50. Big company vs startup vs one-man team: ဘယ်ဟာ ယူသင့်၊ ဘယ်ဟာ မယူသင့်
+51. One-man team + AI agents: "ဒုတိယလူ" ကို ဖန်တီးခြင်း (အချိန်, စက်, checklist, AI)
+52. Cost of safety: ကာကွယ်မှု များလွန်းရင်လည်း အမှားဖြစ်တယ် (speed vs safety)
+53. လက်ရှိ rule များ (global AGENTS.md + NoLa) နဲ့ နှိုင်းယှဉ်ခြင်း ← နောက်ဆုံးမှ
