@@ -26,3 +26,4 @@
 ## အပိုင်း (ဂ) — တည်ဆောက်နေစဉ်: လူ နဲ့ code agent
 
 * [အခန်း ၁၅ — Small batches, trunk-based development နဲ့ feature flags](chapters/15-small-batches-and-feature-flags.md)
+* [အခန်း ၁၆ — Type system, lint, static analysis](chapters/16-types-lint-static-analysis.md)
