@@ -18,7 +18,7 @@
 7. Idea / brainstorm: ပြဿနာကို မှန်မှန် သတ်မှတ်ခြင်း၊ "ဘာကို မဆောက်ရမလဲ" ✅ [အခန်း ၇](chapters/07-defining-the-problem.md)
 8. Working Backwards / PR-FAQ (Amazon), 6-page memo ✅ [အခန်း ၈](chapters/08-working-backwards-and-memos.md)
 9. Pre-mortem (Gary Klein): မစခင် "ကျရှုံးသွားပြီ" လို့ စိတ်ကူးခြင်း ✅ [အခန်း ၉](chapters/09-pre-mortem.md)
-10. Design doc / RFC review (Google, Uber, Stripe) နဲ့ ADR (Architecture Decision Record)
+10. Design doc / RFC review (Google, Uber, Stripe) နဲ့ ADR (Architecture Decision Record) ✅ [အခန်း ၁၀](chapters/10-design-docs-rfcs-adrs.md)
 11. One-way door vs two-way door ဆုံးဖြတ်ချက်များ (Bezos)
 12. Red team / devil's advocate / "disagree and commit"
 13. Requirements မှားခြင်း: လူက တောင်းတာ ≠ လိုချင်တာ (spec ambiguity)
