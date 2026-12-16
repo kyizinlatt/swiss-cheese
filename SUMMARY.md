@@ -64,3 +64,4 @@
 ## အပိုင်း (ဆ) — Rule တွေ ကိုယ်တိုင်
 
 * [အခန်း ၄၁ — Rule တွေ ဘာလို့ ပျက်လဲ](chapters/41-why-rules-fail.md)
+* [အခန်း ၄၂ — Rule vs guardrail vs automation](chapters/42-rule-guardrail-automation.md)

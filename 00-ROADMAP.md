@@ -60,7 +60,7 @@
 
 ## Part G: Rule တွေ ကိုယ်တိုင်
 41. Rule တွေ ဘာလို့ ပျက်လဲ: rule အများကြီး, ဆန့်ကျင်နေတဲ့ rule, rule drift, ဘယ်သူမှ မဖတ်တဲ့ rule ✅ [အခန်း ၄၁](chapters/41-why-rules-fail.md)
-42. Rule vs guardrail vs automation: "စာနဲ့ ရေးထားတာ" နဲ့ "စက်က တားတာ" ကွာခြားချက်
+42. Rule vs guardrail vs automation: "စာနဲ့ ရေးထားတာ" နဲ့ "စက်က တားတာ" ကွာခြားချက် ✅ [အခန်း ၄၂](chapters/42-rule-guardrail-automation.md)
 43. Normalization of deviance (Challenger): rule ကို တဖြည်းဖြည်း ချိုးလာခြင်း
 44. Rule ကို ဘယ်လို ဖယ်ရှားမလဲ (rule debt)
 45. Documentation ကို အသက်ရှင်အောင် ထားခြင်း: SSOT, docs-as-code
