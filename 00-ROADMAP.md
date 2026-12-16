@@ -72,7 +72,7 @@
 49. Onboarding နဲ့ tribal knowledge ✅ [အခန်း ၄၉](chapters/49-onboarding-and-tribal-knowledge.md)
 
 ## Part I: နှိုင်းယှဉ်ခြင်း
-50. Big company vs startup vs one-man team: ဘယ်ဟာ ယူသင့်၊ ဘယ်ဟာ မယူသင့်
+50. Big company vs startup vs one-man team: ဘယ်ဟာ ယူသင့်၊ ဘယ်ဟာ မယူသင့် ✅ [အခန်း ၅၀](chapters/50-what-to-adopt-by-scale.md)
 51. One-man team + AI agents: "ဒုတိယလူ" ကို ဖန်တီးခြင်း (အချိန်, စက်, checklist, AI)
 52. Cost of safety: ကာကွယ်မှု များလွန်းရင်လည်း အမှားဖြစ်တယ် (speed vs safety)
 53. လက်ရှိ rule များ (global AGENTS.md + NoLa) နဲ့ နှိုင်းယှဉ်ခြင်း ← နောက်ဆုံးမှ

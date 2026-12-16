@@ -75,3 +75,7 @@
 * [အခန်း ၄၇ — Ownership နဲ့ accountability: RACI, DRI](chapters/47-ownership-and-accountability.md)
 * [အခန်း ၄၈ — ပင်ပန်းမှု၊ အချိန်ဖိအား၊ hero culture ရဲ့ အန္တရာယ်](chapters/48-fatigue-pressure-hero-culture.md)
 * [အခန်း ၄၉ — Onboarding နဲ့ tribal knowledge](chapters/49-onboarding-and-tribal-knowledge.md)
+
+## အပိုင်း (ဈ) — နှိုင်းယှဉ်ခြင်း
+
+* [အခန်း ၅၀ — Big company vs startup vs one-man team: ဘယ်ဟာ ယူသင့်၊ ဘယ်ဟာ မယူသင့်](chapters/50-what-to-adopt-by-scale.md)
