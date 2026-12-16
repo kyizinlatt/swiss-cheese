@@ -15,3 +15,4 @@
 ## အပိုင်း (ခ) — အလုပ်မစခင်: idea မှ plan ထိ
 
 * [အခန်း ၇ — Idea နဲ့ brainstorm: ပြဿနာကို မှန်မှန် သတ်မှတ်ခြင်း](chapters/07-defining-the-problem.md)
+* [အခန်း ၈ — Working Backwards, PR-FAQ နဲ့ 6-page memo](chapters/08-working-backwards-and-memos.md)
