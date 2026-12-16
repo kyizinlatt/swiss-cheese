@@ -36,3 +36,4 @@
 ## အပိုင်း (ဃ) — စစ်ဆေးခြင်း: review, test, gate
 
 * [အခန်း ၂၂ — Code review ကို ထိရောက်အောင်](chapters/22-effective-code-review.md)
+* [အခန်း ၂၃ — Approval ကို အဓိပ္ပာယ်ရှိအောင် ဒီဇိုင်းဆွဲခြင်း](chapters/23-meaningful-approval.md)

@@ -35,7 +35,7 @@
 
 ## Part D: စစ်ဆေးခြင်း (review, test, gate)
 22. Code review ကို ထိရောက်အောင်: PR size, checklist, reviewer ရွေးခြင်း, CODEOWNERS ✅ [အခန်း ၂၂](chapters/22-effective-code-review.md)
-23. Approval ကို အဓိပ္ပာယ်ရှိအောင် ဒီဇိုင်းဆွဲခြင်း: approval fatigue, "what am I approving" summary, two-person rule
+23. Approval ကို အဓိပ္ပာယ်ရှိအောင် ဒီဇိုင်းဆွဲခြင်း: approval fatigue, "what am I approving" summary, two-person rule ✅ [အခန်း ၂၃](chapters/23-meaningful-approval.md)
 24. Testing pyramid: unit / integration / e2e / contract / property-based / mutation testing
 25. Automated gates: CI, required checks, branch protection, merge queue
 26. AI reviewer များ (CodeRabbit, Copilot review, Claude review) ရဲ့ အားသာချက်/ကန့်သတ်ချက်

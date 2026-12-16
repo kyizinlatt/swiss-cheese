@@ -1,0 +1,165 @@
+# အခန်း ၂၃ — Approval ကို အဓိပ္ပာယ်ရှိအောင် ဒီဇိုင်းဆွဲခြင်း
+
+> ည ၁၁ နာရီ။ ဖုန်းမှာ "Login ကို approve လုပ်မလား" notification တက်လာတယ်။ Ignore လုပ်လိုက်တယ်။ နောက်တစ်ခု တက်လာတယ်။ နောက်တစ်ခု။ နောက်တစ်ခု။
+>
+> တစ်နာရီလောက်ကြာတော့ အိပ်ချင်လွန်းလို့ "Approve" ကို နှိပ်လိုက်တယ်။ ဆူညံသံ ရပ်သွားတယ်။
+>
+> 2022 ခုနှစ် Uber ရဲ့ security incident က ဒီလို စခဲ့တာပါ။
+
+## ဒီအခန်းပြီးရင်
+
+- Approval fatigue က ဘာကြောင့် ဖြစ်လဲ၊ ဘာကြောင့် အန္တရာယ်ရှိလဲ နားလည်မယ်။
+- "ငါ ဘာကို approve လုပ်နေတာလဲ" ဆိုတာ ရှင်းအောင် approval ကို ဒီဇိုင်းဆွဲတတ်မယ်။
+- Two-person rule ရဲ့ အားသာချက်နဲ့ အပေါက်ကို သိမယ်။
+- Agent ရဲ့ permission prompt တွေကို အဓိပ္ပာယ်ရှိအောင် ပြန်စီတတ်မယ်။
+
+### 23.1 Approval ကို ဘာလို့ ထည့်ထားတာလဲ
+
+Approval (ခွင့်ပြုချက်) ဆိုတာ "ဒီ လုပ်ဆောင်ချက်ကို ဆက်မလုပ်ခင် လူတစ်ယောက် **စဉ်းစားပြီး** သဘောတူကြောင်း" ပြတဲ့ အလွှာပါ။ အဓိက စကားလုံးက **စဉ်းစားပြီး**။
+
+အခန်း ၁ မှာ approval ဘာလို့ အမှားကို လွတ်သွားစေလဲ ပြောခဲ့တယ် — automation bias, absence error, diffusion of responsibility။ ဒီအခန်းမှာတော့ မေးခွန်းကို ပြောင်းမေးမယ် — **ဘယ်လို ဒီဇိုင်းဆွဲရင် approval က တကယ် စဉ်းစားမှု ဖြစ်လာမလဲ**။
+
+### 23.2 Approval fatigue
+
+Uber ရဲ့ 2022 security update အရ — attacker က contractor ရဲ့ password ကို ရထားတယ်။ Login ဝင်ဖို့ ထပ်ခါထပ်ခါ ကြိုးစားတယ်။ "ကြိမ်တိုင်း contractor ဆီ two-factor approval request ရောက်ပြီး အစပိုင်းမှာ ဝင်ခွင့် ပိတ်ခဲ့တယ်"။ ဒါပေမဲ့ နောက်ဆုံးမှာ "contractor က တစ်ခုကို လက်ခံလိုက်ပြီး attacker ဝင်သွားတယ်"။
+
+ဒါကို MFA fatigue (MFA bombing) လို့ ခေါ်တယ်။ Security layer က တည်ရှိနေတယ်၊ အလုပ်လည်း လုပ်တယ်။ ဒါပေမဲ့ **လူ့ စိတ်ရှည်မှုက အကန့်အသတ် ရှိတယ်**။
+
+Approval fatigue ကို ဖြစ်စေတာ —
+
+| အကြောင်းရင်း | ဥပမာ |
+| --- | --- |
+| **အရေအတွက် များ** | တစ်ရက် agent permission prompt ရာချီ |
+| **အများစုက ဘာမှ မဖြစ်** | ၉၉% approve ရတဲ့ prompt — ဘာလို့ ဖတ်မလဲ |
+| **အချက်အလက် မလုံလောက်** | "Run `bash`?" — ဘာ command လဲ၊ ဘာကို ထိမလဲ |
+| **ငြင်းရင် အလုပ်ရပ်** | Reject လုပ်ရင် agent ရပ်၊ ပြန်စရ |
+| **ငြင်းရင် ကိုယ့်အပေါ် အပြစ်** | "မင်းကြောင့် release နောက်ကျတယ်" |
+
+အခန်း ၁ ရဲ့ alert override လေ့လာချက် (van der Sijs 2006 — ဆေးညွှန်းစနစ် alert တွေကို ၄၉–၉၆% override) နဲ့ အတူတူပါပဲ။ Alert/approval များလေ တစ်ခုချင်းရဲ့ တန်ဖိုး ကျလေ။
+
+Anthropic ကလည်း Claude Code sandboxing ရေးသားချက် (2025) မှာ ဒီပြဿနာကို တိုက်ရိုက် ဝန်ခံထားတယ် — "approve" ကို အမြဲ နှိပ်နေရတာက အလုပ်ကို နှေးစေရုံမက user တွေ ဘာကို approve လုပ်နေလဲ သေချာ မကြည့်တော့တဲ့ "approval fatigue" ကို ဖြစ်စေပြီး **ပိုမလုံခြုံ** စေတယ်တဲ့။ သူတို့ရဲ့ ဖြေရှင်းနည်းက approval ကို ထပ်တိုးတာ မဟုတ်ဘဲ sandbox (filesystem နဲ့ network နယ်နိမိတ်) ထဲမှာ agent ကို လွတ်လပ်စွာ လုပ်ခွင့်ပေးပြီး **နယ်နိမိတ်ကို ကျော်မှ** မေးတာပါ။ Internal အသုံးမှာ permission prompt **၈၄%** လျော့သွားတယ်လို့ ဆိုတယ်။
+
+ဒီသင်ခန်းစာက ရှင်းတယ် — **approval နည်းနည်း၊ ဒါပေမဲ့ တစ်ခုချင်းက အရေးကြီး**။
+
+### 23.3 "ငါ ဘာကို approve လုပ်နေတာလဲ"
+
+Approval ကောင်း တစ်ခုက approver ကို မေးခွန်း ငါးခု ဖြေပေးရမယ် —
+
+1. **ဘာ** ဖြစ်မလဲ — လုပ်ဆောင်ချက်ကို လူ့စကားနဲ့
+2. **ဘာကို** ထိမလဲ — ဘယ် environment, ဘယ် data, ဘယ်နှစ်ခု
+3. **ပြန်ရုတ်လို့ ရလား** — ခဲတံ/ဘောပင်/တက်တူး (အခန်း ၁၁)
+4. **ဘာလို့** — ဘယ် task, ဘယ်သူ တောင်းလဲ
+5. **အရင် approve လုပ်ခဲ့တာနဲ့ ဘာကွာလဲ** — ပြောင်းလဲမှုသာ
+
+ညံ့တဲ့ approval နဲ့ ကောင်းတဲ့ approval ကို ယှဉ်ကြည့် —
+
+| ညံ့ | ကောင်း |
+| --- | --- |
+| `Run: psql -c "DELETE FROM orders WHERE ..."` [Allow] | **Production** `orders` table ကနေ row **၁၂,၄၀၀** ကို ဖျက်မယ် (2023 မတိုင်ခင် cancelled order များ)။ **ပြန်ရုတ်မရ** — backup နောက်ဆုံး ၃ နာရီ အရင်။ Task: data cleanup #482။ [Dry run အရင် ကြည့်မယ်] [ဖျက်မယ်] |
+| "Merge this PR?" [Approve] | ဖိုင် ၃ ခု၊ +၄၂/−၁၀။ Migration မပါ။ Test ၁၂ ခု pass။ Reviewer: @alice ✔ |
+| "Login request" [Approve] | Login — **Lagos, Nigeria**၊ device အသစ်၊ ၂ မိနစ်အတွင်း ၁၄ ကြိမ်မြောက်။ ဖုန်း screen ပေါ်က နံပါတ်ကို ရိုက်ပါ: [ __ ] |
+
+ကောင်းတဲ့ ဘက်မှာ ပါတဲ့ ဒီဇိုင်း နည်းစနစ်တွေ —
+
+- **အရေအတွက်နဲ့ environment ကို ထင်ရှားစွာ** — "production", "12,400" ကို bold။
+- **ပြန်ရုတ်မရကြောင်း ထင်ရှားစွာ**။
+- **ပုံမှန်မဟုတ်တာကို ထုတ်ပြ** — ၁၄ ကြိမ်မြောက်, device အသစ်။ Fatigue attack ကို approver ကိုယ်တိုင် မြင်ရ။
+- **Active input တောင်း** — နံပါတ် ရိုက်ခိုင်းတာ၊ ဖျက်မယ့် resource နာမည်ကို ရိုက်ခိုင်းတာ (GitHub က repository ဖျက်ရင် နာမည် ရိုက်ခိုင်းသလို)။ Button နှိပ်ရုံ မဟုတ်ဘဲ **ဦးနှောက် နည်းနည်း သုံးရ**အောင်။ (အခန်း ၁၇ poka-yoke)
+- **အန္တရာယ် နည်းတဲ့ ရွေးချယ်စရာကို default** — "Dry run အရင်" က ပထမ button။
+
+Active input ကိုလည်း အလွန်အကျွံ မသုံးနဲ့။ ပုံမှန် merge တိုင်း repo နာမည် ရိုက်ခိုင်းရင် လက်က အလိုလို ရိုက်သွားမယ် — fatigue အသစ် ဖြစ်လာမယ်။ **တက်တူး** အတွက်ပဲ သုံးပါ။
+
+### 23.4 Approval ကို ဘယ်အမြင့်မှာ ထားမလဲ
+
+Approval ကို အဆင့် နှစ်မျိုးမှာ ထားနိုင်တယ် —
+
+- **အသေးစိတ်** — command တိုင်း၊ ဖိုင် ရေးတိုင်း
+- **အမြင့်** — plan တစ်ခုလုံး၊ PR တစ်ခုလုံး၊ deploy တစ်ခုလုံး
+
+အသေးစိတ် approval များရင် fatigue ဖြစ်တယ်။ အမြင့် approval တစ်ခုတည်းဆိုရင် အသေးစိတ်ထဲမှာ ပုန်းနေတဲ့ တက်တူး တစ်ခုကို လွတ်သွားနိုင်တယ်။
+
+လက်တွေ့ ပေါင်းစပ်နည်း —
+
+```mermaid
+flowchart TD
+    A[လုပ်ဆောင်ချက်] --> B{Sandbox / allowlist ထဲမှာလား}
+    B -- ဟုတ် --> C[မမေးဘဲ လုပ်]
+    B -- မဟုတ် --> D{Deny list ထဲမှာလား}
+    D -- ဟုတ် --> E[တားမယ် — မမေးဘူး]
+    D -- မဟုတ် --> F{တက်တူးလား}
+    F -- ဟုတ် --> G[အသေးစိတ် approval + active input]
+    F -- မဟုတ် --> H[Plan/PR အဆင့်မှာ စုပြီး approval]
+```
+
+အဓိက အချက် — **ဘယ်တော့မှ approve မလုပ်သင့်တဲ့ အရာကို မမေးနဲ့၊ တားလိုက်**။ "Production database ကို drop မလား?" လို့ မေးနေရင် တစ်ရက်ရက် တစ်ယောက်ယောက် approve လုပ်မိမယ်။ အခန်း ၄၂ ရဲ့ "rule vs guardrail" ကို ကြည့်ပါ။
+
+### 23.5 Two-person rule
+
+Two-person rule (လူနှစ်ယောက် စည်းမျဉ်း) က အရေးကြီး လုပ်ဆောင်ချက်တစ်ခုကို **လူတစ်ယောက်တည်း မလုပ်နိုင်** အောင် လုပ်တာပါ။
+
+- **Nuclear weapon** — US Air Force ရဲ့ Minuteman launch crew က launch order ကို နှစ်ယောက်လုံး စစ်ရတယ်၊ ဝေးဝေး ထားတဲ့ သော့ နှစ်ချောင်းကို တစ်ပြိုင်နက် လှည့်ရတယ်။
+- **ဘဏ်** — Vault ကို သော့ နှစ်ချောင်း ဒါမှမဟုတ် combination ကို ခွဲထားပြီး ဘယ်သူမှ တစ်ခုလုံး မသိအောင်။ ငွေလွှဲ အကြီးကို လူနှစ်ယောက် approve။
+- **Cloud** — AWS လို provider တွေမှာ multi-party approval — ကာကွယ်ထားတဲ့ လုပ်ဆောင်ချက်ကို approver အရေအတွက် သတ်မှတ်ထားသလောက် approve မှ ရ။
+- **Software** — Branch protection မှာ "approve ၂ ခု လို"၊ author ကိုယ်တိုင် approve မရ။
+
+ဒါပေမဲ့ two-person rule မှာလည်း အပေါက် ရှိတယ် —
+
+1. **ဒုတိယလူက ပထမလူကို ယုံတယ်** — "Alice က approve ထားပြီ၊ သူ စစ်ပြီးသားပဲ"။ ပထမလူကလည်း "ဒုတိယလူ စစ်မှာပဲ"။ အခန်း ၁ ရဲ့ diffusion of responsibility — လူနှစ်ယောက် ရှိလို့ ကိုယ့်တာဝန် တစ်ဝက် လျော့သွားတယ် ထင်တယ်။
+2. **တူညီတဲ့ အချက်အလက်ကိုပဲ မြင်တယ်** — နှစ်ယောက်လုံး တူညီတဲ့ misleading summary ကို ဖတ်ရင် နှစ်ယောက်လုံး မှားမယ်။
+3. **အာဏာ မညီ** — Senior က approve လုပ်ပြီးသားကို junior က ငြင်းဖို့ ခက်တယ်။
+4. **ပေါင်းကြံခြင်း** — လူနှစ်ယောက် တိုင်ပင်ရင် rule ပျက်တယ်။ (Two-person rule က လူ **တစ်ယောက်** တည်းကို ကာကွယ်ဖို့ ဒီဇိုင်းဆွဲထားတာ။)
+5. **ခိုင်လုံမှု vs စစ်မှန်မှု** — Wikipedia ရဲ့ two-man rule စာမျက်နှာမှာ ထောက်ပြထားသလို nuclear two-person concept က order **စစ်မှန်ကြောင်း** ကို စစ်တယ်၊ order ပေးသူရဲ့ **ဆုံးဖြတ်ချက် မှန်ကြောင်း** ကို မစစ်ဘူး။ Software မှာလည်း approve နှစ်ခုက "process ပြည့်စုံတယ်" လို့ပဲ ပြတယ်၊ "change မှန်တယ်" လို့ မပြဘူး။
+
+ဒါတွေကို လျှော့ချနည်း —
+
+- **ဒုတိယလူကို မတူတဲ့ မေးခွန်း ပေး** — ပထမ reviewer: "code မှန်လား"၊ ဒုတိယ (owner): "ဒီ system မှာ ဘေးထွက် ဆိုးကျိုး ရှိလား"။
+- **ဒုတိယလူကို raw data ကြည့်ခိုင်း** — summary သာမက dry run output, query result။
+- **အမည်နဲ့ တာဝန် ချိတ်** — "Approved by @bob" က တာဝန် ရှိကြောင်း မှတ်တမ်း။ AWS multi-party approval မှာလည်း approval တစ်ခုချင်းကို လူတစ်ယောက်ချင်းရဲ့ identity နဲ့ ချိတ်ထားတယ်။
+
+### 23.6 Code agent ရဲ့ permission prompt များ
+
+Agent နဲ့ အလုပ်လုပ်ရင် approval fatigue က အမြန်ဆုံး ရောက်လာတယ်။ Agent က တစ်နာရီမှာ command ရာချီ run နိုင်တယ်။ ဒါကို §23.4 ရဲ့ ပုံစံနဲ့ ပြန်စီပါ —
+
+| အမျိုးအစား | ဥပမာ | ကိုင်တွယ်ပုံ |
+| --- | --- | --- |
+| ဖတ်ရုံ | `ls`, `cat`, `grep`, `git status` | Allowlist — မမေး |
+| Workspace ထဲ ပြင် | ဖိုင် edit, test run | Sandbox ထဲ — မမေး၊ git က ခဲတံ ဖြစ်စေ |
+| ပြင်ပ ထိ | `git push`, package install, network | မေး — command အပြည့် ပြ |
+| တက်တူး | Production DB, `rm -rf`, secret ထိ, force push | Deny ဒါမှမဟုတ် hook နဲ့ တား |
+
+ဒါ့အပြင် —
+
+- **Plan ကို approve, command ကို မဟုတ်** — Agent ကို plan အရင်ပြခိုင်းပြီး plan ကို approve လုပ်တယ် (အခန်း ၁၈)။ Plan ထဲမှာ တက်တူး ပါရင် အဲ့ဒီ step ကျမှ ထပ်မေး။
+- **Agent ကို approval summary ရေးခိုင်း** — §23.3 ရဲ့ မေးခွန်း ငါးခုကို agent ကိုယ်တိုင် ဖြေပြီးမှ မေးခိုင်း။ ဒါပေမဲ့ summary ကို ယုံရုံ မဟုတ်ဘဲ command ကိုယ်တိုင်ကိုပါ ကြည့်ပါ (summary နဲ့ command မကိုက်ရင် အဲ့ဒါ red flag)။
+- **"Always allow" ကို သတိထား** — Fatigue ဖြစ်လာရင် "ဒီ session အတွက် အကုန် allow" ကို နှိပ်ချင်တယ်။ ဒါက sandbox မရှိရင် approval layer တစ်ခုလုံးကို ဖြုတ်လိုက်တာပါ။
+
+### 23.7 ကုမ္ပဏီကြီး၊ startup၊ one-man team
+
+| | ကုမ္ပဏီကြီး | Startup | One-man team + agent |
+| --- | --- | --- | --- |
+| Two-person | Branch protection ၂ approve, prod access မှာ multi-party | Prod migration မှာ ၂ ယောက် | မရှိ — အချိန်ကို ဒုတိယလူ (အခန်း ၅၁) |
+| Fatigue လျှော့ | Risk-based approval, auto-approve ခဲတံ | ခဲတံ ကို auto-merge | Sandbox + allowlist + deny list |
+| Approval UI | Dry run, blast radius ပြ | Deploy summary | Agent ကို approval summary ရေးခိုင်း |
+| Active input | တက်တူး မှာ resource နာမည် ရိုက် | တက်တူး မှာ | Hook နဲ့ confirm ခိုင်း |
+
+## မှတ်ထားရန်
+
+- Approval ရဲ့ တန်ဖိုး = approver ရဲ့ **စဉ်းစားမှု**။ Click က စဉ်းစားမှု မဟုတ်ဘူး။
+- Approval များလေ တစ်ခုချင်း တန်ဖိုး ကျလေ။ **နည်းနည်း၊ ဒါပေမဲ့ အရေးကြီး**။
+- Approval UI — ဘာ၊ ဘာကို၊ ပြန်ရုတ်ရလား၊ ဘာလို့၊ ဘာကွာလဲ။ ပုံမှန်မဟုတ်တာကို ထုတ်ပြ။
+- ဘယ်တော့မှ မလုပ်သင့်တာကို မမေးနဲ့ — **တား**။
+- Two-person rule — ဒုတိယလူကို မတူတဲ့ မေးခွန်းနဲ့ raw data ပေး။ Approve နှစ်ခု ≠ change မှန်။
+- Agent prompt ကို sandbox/allowlist/deny/approve အဖြစ် ခွဲ။
+
+## ကိုယ်တိုင် စမ်းကြည့်ရန်
+
+1. Agent session တစ်ခုရဲ့ permission prompt တွေကို ရေတွက်ပါ။ §23.6 ဇယားနဲ့ ခွဲပါ။ ဘယ်နှခုက မမေးသင့်တာလဲ၊ ဘယ်နှခုက တားသင့်တာလဲ။
+2. ကိုယ့် team ရဲ့ approval တစ်ခု (deploy, merge, access request) ကို ယူပြီး §23.3 မေးခွန်း ငါးခုကို ဖြေပေးလား စစ်ပါ။
+3. Branch protection setting ကို ဖွင့်ကြည့်ပါ — author ကိုယ်တိုင် approve လို့ရလား၊ admin က bypass လုပ်လို့ရလား။
+
+## Sources
+
+- Uber. [Security update](https://www.uber.com/newsroom/security-update/) (September 2022).
+- Dworken, D. & Weller-Davies, O. (2025). [Beyond permission prompts: making Claude Code more secure and autonomous](https://www.anthropic.com/engineering/claude-code-sandboxing). Anthropic Engineering.
+- van der Sijs, H. et al. (2006). Overriding of drug safety alerts in computerized physician order entry. *JAMIA*, 13(2) (ကြည့် — အခန်း ၁)။
+- Wikipedia. [Two-man rule](https://en.wikipedia.org/wiki/Two-man_rule) (US Air Force Instruction 91-104 ကို ကိုးကား)။
