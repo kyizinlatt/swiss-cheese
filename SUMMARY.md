@@ -28,3 +28,4 @@
 * [အခန်း ၁၅ — Small batches, trunk-based development နဲ့ feature flags](chapters/15-small-batches-and-feature-flags.md)
 * [အခန်း ၁၆ — Type system, lint, static analysis](chapters/16-types-lint-static-analysis.md)
 * [အခန်း ၁၇ — Poka-yoke: အမှား လုပ်လို့ မရအောင် ဒီဇိုင်းဆွဲခြင်း](chapters/17-poka-yoke.md)
+* [အခန်း ၁၈ — Code agent ကို စည်းကမ်းထိန်းခြင်း](chapters/18-controlling-code-agents.md)
