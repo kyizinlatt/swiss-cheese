@@ -22,3 +22,7 @@
 * [အခန်း ၁၂ — Red team, devil's advocate နဲ့ "disagree and commit"](chapters/12-red-team-and-disagree-and-commit.md)
 * [အခန်း ၁၃ — Requirements မှားခြင်း: လူက တောင်းတာ ≠ လိုချင်တာ](chapters/13-requirements-and-ambiguity.md)
 * [အခန်း ၁၄ — Scope creep နဲ့ prior art ရှာခြင်း](chapters/14-scope-creep-and-prior-art.md)
+
+## အပိုင်း (ဂ) — တည်ဆောက်နေစဉ်: လူ နဲ့ code agent
+
+* [အခန်း ၁၅ — Small batches, trunk-based development နဲ့ feature flags](chapters/15-small-batches-and-feature-flags.md)

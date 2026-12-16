@@ -25,7 +25,7 @@
 14. Scope creep နဲ့ "prior art" ရှာခြင်း: ရှိပြီးသားကို ထပ်မဆောက်ခြင်း ✅ [အခန်း ၁၄](chapters/14-scope-creep-and-prior-art.md)
 
 ## Part C: တည်ဆောက်နေစဉ် (human + code agent)
-15. Small batches / trunk-based development / feature flags
+15. Small batches / trunk-based development / feature flags ✅ [အခန်း ၁၅](chapters/15-small-batches-and-feature-flags.md)
 16. Type system, lint, static analysis: "make illegal states unrepresentable"
 17. Poka-yoke (Toyota): အမှားလုပ်လို့ မရအောင် ဒီဇိုင်းဆွဲခြင်း
 18. Code agent ကို စည်းကမ်းထိန်းခြင်း: context, instructions, hooks, sandbox, permission
