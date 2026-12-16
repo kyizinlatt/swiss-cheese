@@ -135,5 +135,5 @@ One-man team + agent မှာ rule ပြဿနာ ထူးခြားတယ�
 - Hollnagel, E., Wears, R. L. & Braithwaite, J. (2015). [From Safety-I to Safety-II: A White Paper](https://www.england.nhs.uk/signuptosafety/wp-content/uploads/sites/16/2015/10/safety-1-safety-2-whte-papr.pdf). The Resilient Health Care Net.
 - Wikipedia. [Work-to-rule](https://en.wikipedia.org/wiki/Work-to-rule).
 - Jaroslawicz, D. et al. (2025). [How Many Instructions Can LLMs Follow at Once?](https://arxiv.org/abs/2507.11538) (ကြည့် — အခန်း ၁၈)။
-- Liu, N. F. et al. (2023). [Lost in the Middle: How Language Models Use Long Contexts](https://arxiv.org/abs/2307.03172) (ကြည့် — အခန်း ၁၈)။
+- Liu, N. F. et al. (2024). [Lost in the Middle: How Language Models Use Long Contexts](https://arxiv.org/abs/2307.03172) (ကြည့် — အခန်း ၁၈)။
 - ISMP (2026). Hierarchy of effectiveness (ကြည့် — အခန်း ၃၉)။
