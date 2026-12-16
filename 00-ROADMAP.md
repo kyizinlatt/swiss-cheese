@@ -43,7 +43,7 @@
 28. Database / migration အန္တရာယ်: expand-contract, backward-compatible migration, backup စစ်ခြင်း ✅ [အခန်း ၂၈](chapters/28-database-migrations.md)
 
 ## Part E: ထုတ်လွှတ်ခြင်းနဲ့ production
-29. Deploy pipeline: staging, canary, blue-green, progressive rollout
+29. Deploy pipeline: staging, canary, blue-green, progressive rollout ✅ [အခန်း ၂၉](chapters/29-deploy-pipeline.md)
 30. Feature flags နဲ့ kill switch
 31. Rollback / roll-forward: "၅ မိနစ်နဲ့ ပြန်ရုတ်လို့ရလား"
 32. Config နဲ့ secret အမှားများ (outage အများစုရဲ့ အကြောင်းရင်း)
