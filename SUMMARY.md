@@ -32,3 +32,7 @@
 * [အခန်း ၁၉ — Agent ရဲ့ ထူးခြားတဲ့ အမှားများ](chapters/19-agent-specific-failures.md)
 * [အခန်း ၂၀ — Agent output ကို ယုံကြည်ရမလား စစ်ခြင်း](chapters/20-verifying-agent-output.md)
 * [အခန်း ၂၁ — Pair programming နဲ့ mob programming](chapters/21-pair-and-mob-programming.md)
+
+## အပိုင်း (ဃ) — စစ်ဆေးခြင်း: review, test, gate
+
+* [အခန်း ၂၂ — Code review ကို ထိရောက်အောင်](chapters/22-effective-code-review.md)
