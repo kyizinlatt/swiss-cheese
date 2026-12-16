@@ -20,3 +20,4 @@
 * [အခန်း ၁၀ — Design doc, RFC review နဲ့ ADR](chapters/10-design-docs-rfcs-adrs.md)
 * [အခန်း ၁၁ — တစ်လမ်းသွား တံခါး နဲ့ နှစ်လမ်းသွား တံခါး](chapters/11-one-way-and-two-way-doors.md)
 * [အခန်း ၁၂ — Red team, devil's advocate နဲ့ "disagree and commit"](chapters/12-red-team-and-disagree-and-commit.md)
+* [အခန်း ၁၃ — Requirements မှားခြင်း: လူက တောင်းတာ ≠ လိုချင်တာ](chapters/13-requirements-and-ambiguity.md)

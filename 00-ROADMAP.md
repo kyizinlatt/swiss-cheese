@@ -21,7 +21,7 @@
 10. Design doc / RFC review (Google, Uber, Stripe) နဲ့ ADR (Architecture Decision Record) ✅ [အခန်း ၁၀](chapters/10-design-docs-rfcs-adrs.md)
 11. One-way door vs two-way door ဆုံးဖြတ်ချက်များ (Bezos) ✅ [အခန်း ၁၁](chapters/11-one-way-and-two-way-doors.md)
 12. Red team / devil's advocate / "disagree and commit" ✅ [အခန်း ၁၂](chapters/12-red-team-and-disagree-and-commit.md)
-13. Requirements မှားခြင်း: လူက တောင်းတာ ≠ လိုချင်တာ (spec ambiguity)
+13. Requirements မှားခြင်း: လူက တောင်းတာ ≠ လိုချင်တာ (spec ambiguity) ✅ [အခန်း ၁၃](chapters/13-requirements-and-ambiguity.md)
 14. Scope creep နဲ့ "prior art" ရှာခြင်း: ရှိပြီးသားကို ထပ်မဆောက်ခြင်း
 
 ## Part C: တည်ဆောက်နေစဉ် (human + code agent)
