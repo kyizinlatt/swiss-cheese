@@ -56,7 +56,7 @@
 37. Blameless postmortem (Google SRE, Etsy) နဲ့ "5 whys" ရဲ့ ကန့်သတ်ချက် ✅ [အခန်း ၃၇](chapters/37-blameless-postmortem.md)
 38. Near-miss reporting: မဖြစ်ခဲ့ပေမဲ့ နီးခဲ့တာကို မှတ်ခြင်း ✅ [အခန်း ၃၈](chapters/38-near-miss-reporting.md)
 39. သင်ခန်းစာကို စနစ်ထဲ ပြန်ထည့်ခြင်း: rule အသစ် vs automation vs design ပြောင်းခြင်း ✅ [အခန်း ၃၉](chapters/39-feeding-lessons-back.md)
-40. ကျော်ကြားတဲ့ incident case studies (Knight Capital, GitLab DB delete, AWS S3 2017, CrowdStrike 2024, Cloudflare)
+40. ကျော်ကြားတဲ့ incident case studies (Knight Capital, GitLab DB delete, AWS S3 2017, CrowdStrike 2024, Cloudflare) ✅ [အခန်း ၄၀](chapters/40-incident-case-studies.md)
 
 ## Part G: Rule တွေ ကိုယ်တိုင်
 41. Rule တွေ ဘာလို့ ပျက်လဲ: rule အများကြီး, ဆန့်ကျင်နေတဲ့ rule, rule drift, ဘယ်သူမှ မဖတ်တဲ့ rule
