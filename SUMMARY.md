@@ -68,3 +68,7 @@
 * [အခန်း ၄၃ — Normalization of deviance: rule ကို တဖြည်းဖြည်း ချိုးလာခြင်း](chapters/43-normalization-of-deviance.md)
 * [အခန်း ၄၄ — Rule ကို ဘယ်လို ဖယ်ရှားမလဲ (rule debt)](chapters/44-rule-debt.md)
 * [အခန်း ၄၅ — Documentation ကို အသက်ရှင်အောင် ထားခြင်း: SSOT, docs-as-code](chapters/45-living-documentation.md)
+
+## အပိုင်း (ဇ) — လူ၊ အဖွဲ့၊ ယဉ်ကျေးမှု
+
+* [အခန်း ၄၆ — Psychological safety: အမှားကို ပြောရဲတဲ့ ယဉ်ကျေးမှု](chapters/46-psychological-safety.md)
