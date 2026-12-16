@@ -49,3 +49,4 @@
 * [အခန်း ၃၀ — Feature flags နဲ့ kill switch](chapters/30-feature-flags-and-kill-switches.md)
 * [အခန်း ၃၁ — Rollback နဲ့ roll-forward: ၅ မိနစ်နဲ့ ပြန်ရုတ်လို့ ရလား](chapters/31-rollback-and-roll-forward.md)
 * [အခန်း ၃၂ — Config နဲ့ secret အမှားများ](chapters/32-config-and-secret-errors.md)
+* [အခန်း ၃၃ — Change management: change freeze နဲ့ CAB ရဲ့ အားနည်းချက်](chapters/33-change-management.md)
