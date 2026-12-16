@@ -57,3 +57,4 @@
 
 * [အခန်း ၃၆ — Incident response: on-call, incident commander, runbook](chapters/36-incident-response.md)
 * [အခန်း ၃၇ — Blameless postmortem နဲ့ 5 whys ရဲ့ ကန့်သတ်ချက်](chapters/37-blameless-postmortem.md)
+* [အခန်း ၃၈ — Near-miss reporting: မဖြစ်ခဲ့ပေမဲ့ နီးခဲ့တာကို မှတ်ခြင်း](chapters/38-near-miss-reporting.md)
