@@ -52,3 +52,7 @@
 * [အခန်း ၃၃ — Change management: change freeze နဲ့ CAB ရဲ့ အားနည်းချက်](chapters/33-change-management.md)
 * [အခန်း ၃၄ — Observability: logs, metrics, traces, alerts, SLO နဲ့ error budget](chapters/34-observability-and-slos.md)
 * [အခန်း ၃၅ — Data ကို ကာကွယ်ခြင်း: soft delete, audit log, PITR](chapters/35-protecting-data.md)
+
+## အပိုင်း (စ) — မှားသွားပြီးနောက်
+
+* [အခန်း ၃၆ — Incident response: on-call, incident commander, runbook](chapters/36-incident-response.md)
