@@ -79,3 +79,4 @@
 ## အပိုင်း (ဈ) — နှိုင်းယှဉ်ခြင်း
 
 * [အခန်း ၅၀ — Big company vs startup vs one-man team: ဘယ်ဟာ ယူသင့်၊ ဘယ်ဟာ မယူသင့်](chapters/50-what-to-adopt-by-scale.md)
+* [အခန်း ၅၁ — One-man team + AI agents: ဒုတိယလူ ကို ဖန်တီးခြင်း](chapters/51-one-man-team-second-person.md)

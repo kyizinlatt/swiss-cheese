@@ -134,6 +134,6 @@ One-man team ရဲ့ အားနည်းချက် — **ဒုတိယ�
 
 ## Sources
 
-- Feynman, R. P. (1974). [Cargo Cult Science](https://calteches.library.caltech.edu/51/2/CargoCult.htm). Caltech commencement address; *Engineering and Science*, 37(7).
+- Feynman, R. P. (1974). [Cargo Cult Science](https://calteches.library.caltech.edu/51/2/CargoCult.htm). Caltech commencement address.
 - DORA. [Capabilities: Streamlining change approval](https://dora.dev/capabilities/streamlining-change-approval/).
 - Reason, J. (2000). [Human error: models and management](https://pmc.ncbi.nlm.nih.gov/articles/PMC1117770/). *BMJ*, 320.
