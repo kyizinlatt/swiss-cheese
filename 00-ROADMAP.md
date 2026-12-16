@@ -46,7 +46,7 @@
 29. Deploy pipeline: staging, canary, blue-green, progressive rollout ✅ [အခန်း ၂၉](chapters/29-deploy-pipeline.md)
 30. Feature flags နဲ့ kill switch ✅ [အခန်း ၃၀](chapters/30-feature-flags-and-kill-switches.md)
 31. Rollback / roll-forward: "၅ မိနစ်နဲ့ ပြန်ရုတ်လို့ရလား" ✅ [အခန်း ၃၁](chapters/31-rollback-and-roll-forward.md)
-32. Config နဲ့ secret အမှားများ (outage အများစုရဲ့ အကြောင်းရင်း)
+32. Config နဲ့ secret အမှားများ (outage အများစုရဲ့ အကြောင်းရင်း) ✅ [အခန်း ၃၂](chapters/32-config-and-secret-errors.md)
 33. Change management: change freeze, change advisory board (CAB) ရဲ့ အားနည်းချက်
 34. Observability: logs, metrics, traces, alerts, SLO / error budget
 35. Data ကို ကာကွယ်ခြင်း: soft delete, audit log, point-in-time recovery, "irreversible action" ထိန်းချုပ်ခြင်း

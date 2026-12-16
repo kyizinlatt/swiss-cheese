@@ -48,3 +48,4 @@
 * [အခန်း ၂၉ — Deploy pipeline: staging, canary, blue-green, progressive rollout](chapters/29-deploy-pipeline.md)
 * [အခန်း ၃၀ — Feature flags နဲ့ kill switch](chapters/30-feature-flags-and-kill-switches.md)
 * [အခန်း ၃၁ — Rollback နဲ့ roll-forward: ၅ မိနစ်နဲ့ ပြန်ရုတ်လို့ ရလား](chapters/31-rollback-and-roll-forward.md)
+* [အခန်း ၃၂ — Config နဲ့ secret အမှားများ](chapters/32-config-and-secret-errors.md)
