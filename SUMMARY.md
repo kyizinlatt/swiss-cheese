@@ -18,3 +18,4 @@
 * [အခန်း ၈ — Working Backwards, PR-FAQ နဲ့ 6-page memo](chapters/08-working-backwards-and-memos.md)
 * [အခန်း ၉ — Pre-mortem: မစခင် "ကျရှုံးပြီ" လို့ စိတ်ကူးခြင်း](chapters/09-pre-mortem.md)
 * [အခန်း ၁၀ — Design doc, RFC review နဲ့ ADR](chapters/10-design-docs-rfcs-adrs.md)
+* [အခန်း ၁၁ — တစ်လမ်းသွား တံခါး နဲ့ နှစ်လမ်းသွား တံခါး](chapters/11-one-way-and-two-way-doors.md)
