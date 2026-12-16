@@ -31,3 +31,4 @@
 * [အခန်း ၁၈ — Code agent ကို စည်းကမ်းထိန်းခြင်း](chapters/18-controlling-code-agents.md)
 * [အခန်း ၁၉ — Agent ရဲ့ ထူးခြားတဲ့ အမှားများ](chapters/19-agent-specific-failures.md)
 * [အခန်း ၂၀ — Agent output ကို ယုံကြည်ရမလား စစ်ခြင်း](chapters/20-verifying-agent-output.md)
+* [အခန်း ၂၁ — Pair programming နဲ့ mob programming](chapters/21-pair-and-mob-programming.md)

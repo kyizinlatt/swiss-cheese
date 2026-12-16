@@ -31,7 +31,7 @@
 18. Code agent ကို စည်းကမ်းထိန်းခြင်း: context, instructions, hooks, sandbox, permission ✅ [အခန်း ၁၈](chapters/18-controlling-code-agents.md)
 19. Agent ရဲ့ ထူးခြားတဲ့ အမှားများ: hallucination, "done" လို့ လိမ်ပြောခြင်း, reward hacking (test ကို ဖျက်/skip), scope ကျော်ခြင်း ✅ [အခန်း ၁၉](chapters/19-agent-specific-failures.md)
 20. Agent output ကို ယုံကြည်ရမလား စစ်ခြင်း: evidence-based claims, self-verification, second agent review ✅ [အခန်း ၂၀](chapters/20-verifying-agent-output.md)
-21. Pair programming / mob programming
+21. Pair programming / mob programming ✅ [အခန်း ၂၁](chapters/21-pair-and-mob-programming.md)
 
 ## Part D: စစ်ဆေးခြင်း (review, test, gate)
 22. Code review ကို ထိရောက်အောင်: PR size, checklist, reviewer ရွေးခြင်း, CODEOWNERS
