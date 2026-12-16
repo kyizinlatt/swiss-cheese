@@ -74,3 +74,4 @@
 * [အခန်း ၄၆ — Psychological safety: အမှားကို ပြောရဲတဲ့ ယဉ်ကျေးမှု](chapters/46-psychological-safety.md)
 * [အခန်း ၄၇ — Ownership နဲ့ accountability: RACI, DRI](chapters/47-ownership-and-accountability.md)
 * [အခန်း ၄၈ — ပင်ပန်းမှု၊ အချိန်ဖိအား၊ hero culture ရဲ့ အန္တရာယ်](chapters/48-fatigue-pressure-hero-culture.md)
+* [အခန်း ၄၉ — Onboarding နဲ့ tribal knowledge](chapters/49-onboarding-and-tribal-knowledge.md)
