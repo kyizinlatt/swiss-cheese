@@ -62,7 +62,7 @@
 41. Rule တွေ ဘာလို့ ပျက်လဲ: rule အများကြီး, ဆန့်ကျင်နေတဲ့ rule, rule drift, ဘယ်သူမှ မဖတ်တဲ့ rule ✅ [အခန်း ၄၁](chapters/41-why-rules-fail.md)
 42. Rule vs guardrail vs automation: "စာနဲ့ ရေးထားတာ" နဲ့ "စက်က တားတာ" ကွာခြားချက် ✅ [အခန်း ၄၂](chapters/42-rule-guardrail-automation.md)
 43. Normalization of deviance (Challenger): rule ကို တဖြည်းဖြည်း ချိုးလာခြင်း ✅ [အခန်း ၄၃](chapters/43-normalization-of-deviance.md)
-44. Rule ကို ဘယ်လို ဖယ်ရှားမလဲ (rule debt)
+44. Rule ကို ဘယ်လို ဖယ်ရှားမလဲ (rule debt) ✅ [အခန်း ၄၄](chapters/44-rule-debt.md)
 45. Documentation ကို အသက်ရှင်အောင် ထားခြင်း: SSOT, docs-as-code
 
 ## Part H: လူ၊ အဖွဲ့၊ ယဉ်ကျေးမှု

@@ -66,3 +66,4 @@
 * [အခန်း ၄၁ — Rule တွေ ဘာလို့ ပျက်လဲ](chapters/41-why-rules-fail.md)
 * [အခန်း ၄၂ — Rule vs guardrail vs automation](chapters/42-rule-guardrail-automation.md)
 * [အခန်း ၄၃ — Normalization of deviance: rule ကို တဖြည်းဖြည်း ချိုးလာခြင်း](chapters/43-normalization-of-deviance.md)
+* [အခန်း ၄၄ — Rule ကို ဘယ်လို ဖယ်ရှားမလဲ (rule debt)](chapters/44-rule-debt.md)
