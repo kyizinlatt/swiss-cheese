@@ -72,3 +72,4 @@
 ## အပိုင်း (ဇ) — လူ၊ အဖွဲ့၊ ယဉ်ကျေးမှု
 
 * [အခန်း ၄၆ — Psychological safety: အမှားကို ပြောရဲတဲ့ ယဉ်ကျေးမှု](chapters/46-psychological-safety.md)
+* [အခန်း ၄၇ — Ownership နဲ့ accountability: RACI, DRI](chapters/47-ownership-and-accountability.md)

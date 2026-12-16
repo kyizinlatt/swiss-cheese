@@ -67,7 +67,7 @@
 
 ## Part H: လူ၊ အဖွဲ့၊ ယဉ်ကျေးမှု
 46. Psychological safety: အမှားကို ပြောရဲတဲ့ ယဉ်ကျေးမှု ✅ [အခန်း ၄၆](chapters/46-psychological-safety.md)
-47. Ownership နဲ့ accountability (RACI, DRI)
+47. Ownership နဲ့ accountability (RACI, DRI) ✅ [အခန်း ၄၇](chapters/47-ownership-and-accountability.md)
 48. ပင်ပန်းမှု၊ အချိန်ဖိအား၊ "hero culture" ရဲ့ အန္တရာယ်
 49. Onboarding နဲ့ tribal knowledge
 
