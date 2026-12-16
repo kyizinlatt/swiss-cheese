@@ -30,3 +30,4 @@
 * [အခန်း ၁၇ — Poka-yoke: အမှား လုပ်လို့ မရအောင် ဒီဇိုင်းဆွဲခြင်း](chapters/17-poka-yoke.md)
 * [အခန်း ၁၈ — Code agent ကို စည်းကမ်းထိန်းခြင်း](chapters/18-controlling-code-agents.md)
 * [အခန်း ၁၉ — Agent ရဲ့ ထူးခြားတဲ့ အမှားများ](chapters/19-agent-specific-failures.md)
+* [အခန်း ၂၀ — Agent output ကို ယုံကြည်ရမလား စစ်ခြင်း](chapters/20-verifying-agent-output.md)
