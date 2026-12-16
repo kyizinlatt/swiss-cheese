@@ -1,5 +1,7 @@
 # အခန်း ၃၇ — Blameless postmortem နဲ့ "5 whys" ရဲ့ ကန့်သတ်ချက်
 
+![Chapter 37 illustration](../assets/chapter-37-blameless-postmortem.png)
+
 > Postmortem meeting။ Slide ပေါ်မှာ —
 >
 > **Root cause: Engineer က production database ကို staging လို့ ထင်ပြီး command run ခဲ့တယ်။**

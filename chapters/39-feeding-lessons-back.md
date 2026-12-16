@@ -1,5 +1,7 @@
 # အခန်း ၃၉ — သင်ခန်းစာကို စနစ်ထဲ ပြန်ထည့်ခြင်း: rule အသစ် vs automation vs design ပြောင်းခြင်း
 
+![Chapter 39 illustration](../assets/chapter-39-systemic-learning.png)
+
 > Postmortem ပြီးတော့ action item ငါးခု —
 >
 > ၁။ Wiki မှာ "production database ကို ထိမယ်ဆိုရင် သတိထားပါ" ထည့်ရန်

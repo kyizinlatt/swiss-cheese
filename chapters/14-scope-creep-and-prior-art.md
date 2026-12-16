@@ -1,5 +1,7 @@
 # အခန်း ၁၄ — Scope creep နဲ့ prior art ရှာခြင်း
 
+![Chapter 14 illustration](../assets/chapter-14-prior-art.png)
+
 > — Task က "Login page မှာ 'Password မေ့သွားပြီ' link ထည့်ပါ"။
 >
 > Agent က link ထည့်တယ်။ ပြီးတော့ "ကူညီချင်လို့" password reset email template အသစ် ရေးတယ်၊ email ပို့တဲ့ service ကို refactor လုပ်တယ်၊ rate limiting ထည့်တယ်၊ password strength meter ထည့်တယ်၊ နောက် dependency သုံးခု ထည့်တယ်။ Diff က ဖိုင် ၂၃ ခု။

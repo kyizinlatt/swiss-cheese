@@ -1,5 +1,7 @@
 # အခန်း ၄၉ — Onboarding နဲ့ tribal knowledge
 
+![Chapter 49 illustration](../assets/chapter-49-onboarding.png)
+
 > Engineer အသစ် ရဲ့ ပထမ အပတ်။
 >
 > README အတိုင်း setup လုပ်တယ်။ Test တွေ fail တယ်။ Slack မှာ မေးတော့ —

@@ -1,5 +1,7 @@
 # အခန်း ၁၁ — တစ်လမ်းသွား တံခါး နဲ့ နှစ်လမ်းသွား တံခါး
 
+![Chapter 11 illustration](../assets/chapter-11-reversible-decisions.png)
+
 > — Team နှစ်ခု ရှိတယ်။
 >
 > Team A က button အရောင် ပြောင်းဖို့ meeting သုံးခါ ထိုင်တယ်။ Design review, product review, leadership review။ နှစ်ပတ် ကြာတယ်။ ပြောင်းပြီးမှ user တွေ မကြိုက်ဘူး ဆိုတာ သိရတယ်၊ ပြန်ပြောင်းဖို့ နောက် နှစ်ပတ်။

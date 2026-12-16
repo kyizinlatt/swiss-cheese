@@ -1,5 +1,7 @@
 # အခန်း ၃၁ — Rollback နဲ့ roll-forward: "၅ မိနစ်နဲ့ ပြန်ရုတ်လို့ ရလား"
 
+![Chapter 31 illustration](../assets/chapter-31-rollback.png)
+
 > Deploy ပြီး ၁၀ မိနစ်။ Error rate တက်နေတယ်။
 >
 > Engineer A: "ဘာကြောင့်လဲ ငါ ရှာလိုက်မယ်။ Log ကြည့်လိုက်ဦးမယ်။ Fix က ၁၅ မိနစ်လောက်ပဲ ကြာမှာ။"

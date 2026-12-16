@@ -1,5 +1,7 @@
 # swiss-cheese — အမှားကို ဘယ်လို ကာကွယ်ကြလဲ
 
+![swiss-cheese book cover](./assets/swiss-cheese-cover.png)
+
 > ဆွစ်ဒိန်ခဲ တစ်ချပ်စီမှာ အပေါက်ရှိတယ်။ ချပ်တွေ ထပ်ထားမှ အမှား မဖြတ်နိုင်တော့ဘူး။
 > — James Reason ရဲ့ Swiss Cheese Model ကို အတိုချုပ်ပြောရရင်
 

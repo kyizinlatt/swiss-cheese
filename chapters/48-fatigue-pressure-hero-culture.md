@@ -1,5 +1,7 @@
 # အခန်း ၄၈ — ပင်ပန်းမှု၊ အချိန်ဖိအား၊ "hero culture" ရဲ့ အန္တရာယ်
 
+![Chapter 48 illustration](../assets/chapter-48-fatigue.png)
+
 > ည ၃ နာရီ။ ဒီ အပတ်ထဲ တတိယ အကြိမ် page ခံရတာ။
 >
 > ကိုကို က ဒီ system ကို အကောင်းဆုံး သိတဲ့ လူ။ အကြိမ်တိုင်း သူ ထပြင်တယ်။ Slack မှာ "🙏 ကိုကို legend" တွေ တက်လာတယ်။ Quarterly review မှာ "most valuable engineer" ဆု ရတယ်။

@@ -1,5 +1,7 @@
 # အခန်း ၁၃ — Requirements မှားခြင်း: လူက တောင်းတာ ≠ လိုချင်တာ
 
+![Chapter 13 illustration](../assets/chapter-13-requirements.png)
+
 > — "User ကို ၃၀ ရက် ကြာရင် logout လုပ်ပါ" လို့ ticket မှာ ရေးထားတယ်။
 >
 > Developer A က ဖတ်တယ် — login ဝင်ပြီး ၃၀ ရက် ပြည့်ရင် logout။ Developer B (code review) က ဖတ်တယ် — နောက်ဆုံး သုံးပြီး ၃၀ ရက် မသုံးရင် logout။ Product manager က ရေးတုန်း စိတ်ထဲ မှာ — ၃၀ ရက် မသုံးရင်။ Security team က — ဘာပဲ ဖြစ်ဖြစ် ၃၀ ရက် ထက် မကျော်ရ။

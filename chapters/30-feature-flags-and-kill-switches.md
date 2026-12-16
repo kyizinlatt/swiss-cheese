@@ -1,5 +1,7 @@
 # အခန်း ၃၀ — Feature flags နဲ့ kill switch
 
+![Chapter 30 illustration](../assets/chapter-30-kill-switch.png)
+
 > အိမ်မှာ main switch ရှိတယ်။ ဝါယာ ကျွမ်းရင် ဆင်းပိတ်ဖို့။
 >
 > ဒါပေမဲ့ main switch ကို **ဝါယာ ကျွမ်းနေတဲ့ အခန်းထဲ** မှာ တပ်ထားရင် ဘာဖြစ်မလဲ။ ဒါမှမဟုတ် switch ကို တစ်ခါမှ မပိတ်ဖူးလို့ သံချေး တက်နေရင်။

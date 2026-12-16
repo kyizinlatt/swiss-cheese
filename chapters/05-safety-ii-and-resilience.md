@@ -1,5 +1,7 @@
 # အခန်း ၅ — Safety-II: ဘာလို့ နေ့တိုင်း အဆင်ပြေနေလဲ
 
+![Chapter 5 illustration](../assets/chapter-05-safety-ii.png)
+
 > — Incident review meeting တစ်ခုမှာ manager က slide တစ်ခု ပြတယ် — "ဒီ လ incident ၃ ခု"။ အားလုံး ခေါင်းညိတ်၊ root cause ရှာ၊ action item ရေး။
 >
 > Team ထဲက တစ်ယောက်က မေးတယ် — "ဒီ လ deploy ဘယ်နှခု လုပ်ခဲ့လဲ"။ ၄၂၀။ "ဒါဆို ၄၁၇ ခုက ဘာလို့ အဆင်ပြေခဲ့တာလဲ"။

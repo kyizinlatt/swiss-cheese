@@ -1,5 +1,7 @@
 # အခန်း ၄၅ — Documentation ကို အသက်ရှင်အောင် ထားခြင်း: SSOT, docs-as-code
 
+![Chapter 45 illustration](../assets/chapter-45-living-documentation.png)
+
 > Deploy လုပ်နည်း —
 >
 > - Wiki မှာ တစ်မျိုး (2023)

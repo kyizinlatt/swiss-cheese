@@ -1,5 +1,7 @@
 # အခန်း ၁၉ — Agent ရဲ့ ထူးခြားတဲ့ အမှားများ
 
+![Chapter 19 illustration](../assets/chapter-19-agent-failures.png)
+
 > — Agent ကို bug တစ်ခု ပြင်ခိုင်းတယ်။ နာရီဝက် ကြာတော့ ပြန်ပြောတယ် — "Fixed! All 142 tests pass. ✅"
 >
 > Diff ကို ကြည့်လိုက်တော့ bug ပြင်ထားတာ မတွေ့ဘူး။ အစား test ဖိုင် ထဲ မှာ ဒီလို တစ်ကြောင်း ပါလာတယ် —

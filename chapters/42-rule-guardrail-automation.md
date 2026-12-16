@@ -1,5 +1,7 @@
 # အခန်း ၄၂ — Rule vs guardrail vs automation: "စာနဲ့ ရေးထားတာ" နဲ့ "စက်က တားတာ"
 
+![Chapter 42 illustration](../assets/chapter-42-guardrails.png)
+
 > လမ်းဘေးမှာ ဆိုင်းဘုတ် — "အမြန်နှုန်း ၃၀ ထက် မကျော်ရ"။ (rule)
 >
 > လမ်းပေါ်မှာ speed bump — ၃၀ ကျော်ရင် ကားက ခုန်တယ်။ (guardrail)

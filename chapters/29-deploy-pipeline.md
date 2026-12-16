@@ -1,5 +1,7 @@
 # အခန်း ၂၉ — Deploy pipeline: staging, canary, blue-green, progressive rollout
 
+![Chapter 29 illustration](../assets/chapter-29-progressive-rollout.png)
+
 > ထမင်းဟင်း အိုး အကြီးကြီး ချက်ပြီးရင် ဧည့်သည် ၁၀၀ ကို မကျွေးခင် ဇွန်း တစ်ဇွန်း မြည်းကြည့်တယ်။
 >
 > မြည်းတာ ကိုယ့်လျှာ တစ်ခုတည်းဆိုရင် ငံလွန်းတာကို သိမယ်။ ဒါပေမဲ့ ဧည့်သည် တစ်ယောက်က ပဲ မစားနိုင်တာကို မသိဘူး။

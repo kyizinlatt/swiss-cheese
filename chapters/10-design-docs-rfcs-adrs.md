@@ -1,5 +1,7 @@
 # အခန်း ၁၀ — Design doc, RFC review နဲ့ ADR
 
+![Chapter 10 illustration](../assets/chapter-10-design-decisions.png)
+
 > — Developer အသစ် တစ်ယောက် code ကို ဖတ်ရင်း ထူးဆန်းတာ တစ်ခု တွေ့တယ်။ Order တွေ ကို database ထဲ တိုက်ရိုက် မရေးဘဲ queue တစ်ခု ကို အရင် ပို့ပြီး ခဏ နေမှ ရေးတယ်။ "ဒါ အလကား ရှုပ်ထွေး နေတာ" လို့ ထင်ပြီး queue ကို ဖြုတ်ပြီး တိုက်ရိုက် ရေးအောင် refactor လုပ်လိုက်တယ်။ Code ပို ရှင်းသွားတယ်၊ test တွေ pass တယ်၊ reviewer လည်း "ကောင်းတယ်" တဲ့။
 >
 > Black Friday ရောက်တော့ database ပြိုတယ်။ Queue က traffic တက်ချိန် database ကို ကာကွယ်ဖို့ ထည့်ထားတာ — နှစ်နှစ် အရင်က incident တစ်ခု ပြီးမှ။ အဲဒီ အကြောင်း ကို ဘယ်မှာမှ မရေးထားဘူး။ ရေးခဲ့တဲ့ သူ က ကုမ္ပဏီ က ထွက်သွားပြီ။

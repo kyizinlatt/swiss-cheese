@@ -1,5 +1,7 @@
 # အခန်း ၃၄ — Observability: logs, metrics, traces, alerts, SLO နဲ့ error budget
 
+![Chapter 34 illustration](../assets/chapter-34-observability.png)
+
 > ကားမောင်းနေတုန်း dashboard မှာ မီးလုံး ၄၀ ရှိတယ်။ တစ်ခုခု လင်းနေတာ အမြဲလိုလို။ "အဲ့ဟာ ခဏခဏ လင်းတတ်တာ" ဆိုပြီး လျစ်လျူရှု ထားတယ်။
 >
 > တစ်နေ့ engine အပူချိန် မီး လင်းတယ်။ ဘယ်သူမှ မမြင်ဘူး — တခြား မီး ၃ လုံးလည်း လင်းနေလို့။

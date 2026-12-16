@@ -1,5 +1,7 @@
 # အခန်း ၁ — လူက approve လုပ်ပေမဲ့ ဘာလို့ လွတ်သွားလဲ
 
+![Chapter 1 illustration](../assets/chapter-01-why-approval-misses-mistakes.png)
+
 > — ညနေ ၅ နာရီခွဲ။ Agent က "Done. All tests pass. Ready to merge." လို့ ပြောတယ်။ Diff က ဖိုင် ၁၄ ခု၊ စာကြောင်း ၆၀၀ ကျော်။ Code တွေက သပ်သပ်ရပ်ရပ်၊ function နာမည်တွေ ကောင်းကောင်း၊ comment တွေလည်း ပါတယ်။ Scroll နည်းနည်း ဆွဲကြည့်ပြီး **Approve** ကို နှိပ်လိုက်တယ်။
 >
 > နောက်နေ့မနက် user တစ်ယောက်ဆီက message ဝင်လာတယ် — "ကျွန်တော့် data တွေ ဘယ်ရောက်သွားလဲ"။

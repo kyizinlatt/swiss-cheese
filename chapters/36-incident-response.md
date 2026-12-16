@@ -1,5 +1,7 @@
 # အခန်း ၃၆ — Incident response: on-call, incident commander, runbook
 
+![Chapter 36 illustration](../assets/chapter-36-incident-response.png)
+
 > ည ၂ နာရီ။ Alert တက်တယ်။ Slack channel ထဲ လူ ၁၂ ယောက် ဝင်လာတယ်။
 >
 > လူ ၄ ယောက်က log ကို ကိုယ့်ဘာသာ ရှာနေတယ်။ ၂ ယောက်က server restart လုပ်ဖို့ အကြံပြုတယ်။ တစ်ယောက်က ပြောပြီးတာနဲ့ restart လုပ်လိုက်တယ် — ဘယ်သူ့ကိုမှ မပြောဘဲ။ တခြား တစ်ယောက်က config ကို ပြင်နေတယ် — ဘယ်သူ့ကိုမှ မပြောဘဲ။ Manager က "ဘယ်လောက် ကြာဦးမလဲ" လို့ ၅ မိနစ်တိုင်း မေးတယ်။ Customer support က ဘာပြောရမလဲ မသိဘူး။

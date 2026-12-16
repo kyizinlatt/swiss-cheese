@@ -1,5 +1,7 @@
 # အခန်း ၅၀ — Big company vs startup vs one-man team: ဘယ်ဟာ ယူသင့်၊ ဘယ်ဟာ မယူသင့်
 
+![Chapter 50 illustration](../assets/chapter-50-team-scale.png)
+
 > Startup တစ်ခုရဲ့ CTO က ကုမ္ပဏီကြီး တစ်ခုက ပြောင်းလာတယ်။ ပထမ လမှာ —
 >
 > - PR တိုင်း approve ၂ ယောက်

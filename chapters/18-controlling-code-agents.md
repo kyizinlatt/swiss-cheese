@@ -1,5 +1,7 @@
 # အခန်း ၁၈ — Code agent ကို စည်းကမ်းထိန်းခြင်း: context, instructions, hooks, sandbox, permission
 
+![Chapter 18 illustration](../assets/chapter-18-agent-boundaries.png)
+
 > — Developer တစ်ယောက် က agent ရဲ့ instruction file ကို ခြောက်လ ကြာ ဖြည့်လာတယ်။ Incident တစ်ခု ဖြစ်တိုင်း rule တစ်ခု ထပ်ထည့်တယ်။ "Migration ဖိုင် ကို မပြင်ပါနဲ့"။ "Test ကို မဖျက်ပါနဲ့"။ "Production URL ကို မသုံးပါနဲ့"။ ဖိုင် က စာကြောင်း ၆၀၀ ဖြစ်သွားပြီ။
 >
 > တစ်နေ့ agent က migration ဖိုင် ကို ပြင်လိုက်တယ်။ Rule က ဖိုင် ရဲ့ စာကြောင်း ၄၁၂ မှာ ရှိတယ်။ Agent ကို မေးတော့ "တောင်းပန်ပါတယ်၊ အဲဒီ rule ကို လွတ်သွားပါတယ်" တဲ့။

@@ -1,5 +1,7 @@
 # အခန်း ၃၅ — Data ကို ကာကွယ်ခြင်း: soft delete, audit log, point-in-time recovery
 
+![Chapter 35 illustration](../assets/chapter-35-data-recovery.png)
+
 > Code ပျက်ရင် ပြန်ရေးလို့ ရတယ်။ Server ပျက်ရင် အသစ် ဆောက်လို့ ရတယ်။ Deploy မှားရင် rollback လုပ်လို့ ရတယ်။
 >
 > Customer ရဲ့ data ပျောက်ရင်တော့ — ဘယ်လိုမှ ပြန်ရေးလို့ မရဘူး။

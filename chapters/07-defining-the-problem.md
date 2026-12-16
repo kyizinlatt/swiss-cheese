@@ -1,5 +1,7 @@
 # အခန်း ၇ — Idea နဲ့ brainstorm: ပြဿနာကို မှန်မှန် သတ်မှတ်ခြင်း
 
+![Chapter 7 illustration](../assets/chapter-07-problem-framing.png)
+
 > — Customer တစ်ယောက်က email ပို့တယ် — "Report ကို Excel နဲ့ export လုပ်လို့ ရအောင် လုပ်ပေးပါ"။
 >
 > Developer က နှစ်ပတ် ကြာ Excel export feature ကို ဆောက်တယ်။ Format လှလှ၊ column တွေ စုံ၊ test တွေ ပါ။ Code review လည်း သေချာ ဖြတ်တယ်။ Bug မရှိဘူး။

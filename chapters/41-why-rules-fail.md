@@ -1,5 +1,7 @@
 # အခန်း ၄၁ — Rule တွေ ဘာလို့ ပျက်လဲ
 
+![Chapter 41 illustration](../assets/chapter-41-rule-drift.png)
+
 > Team wiki ရဲ့ "Engineering Guidelines" စာမျက်နှာ။ စာကြောင်း ၃၄၀။ နောက်ဆုံး ပြင်ခဲ့တာ ၁၄ လ အရင်။ ရေးခဲ့သူ သုံးယောက်ထဲက နှစ်ယောက် ထွက်သွားပြီ။
 >
 > စာကြောင်း ၄၂ — "Database migration တိုင်း DBA approve ရမယ်"။ DBA role ကို ပြီးခဲ့တဲ့ နှစ်က ဖျက်ခဲ့ပြီ။

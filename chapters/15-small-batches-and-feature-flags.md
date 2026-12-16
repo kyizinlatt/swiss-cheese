@@ -1,5 +1,7 @@
 # အခန်း ၁၅ — Small batches, trunk-based development နဲ့ feature flags
 
+![Chapter 15 illustration](../assets/chapter-15-small-batches.png)
+
 > — Feature branch တစ်ခု က သုံးလ ကြာပြီ။ Developer တစ်ယောက် နဲ့ agent က ဖိုင် ၈၀ ကို ပြင်ထားတယ်။ Main branch ကလည်း ဒီ သုံးလ အတွင်း ပြောင်းလဲမှု ၄၀၀ ရှိတယ်။
 >
 > Merge လုပ်တဲ့ နေ့ conflict ၆၀ ကျော်။ နှစ်ရက် ကြာ ဖြေရှင်း တယ်။ ပြီးတော့ deploy လုပ်တယ်။ Bug ၁၂ ခု ပေါ်တယ်။ ဘယ် change က ဘယ် bug ကို ဖြစ်စေလဲ မသိဘူး — ပြောင်းလဲမှု အကုန် တစ်ခါတည်း ဝင်သွား လို့။ Rollback လုပ်ရင် သုံးလစာ အလုပ် အကုန် ပြန်ထွက်မယ်။

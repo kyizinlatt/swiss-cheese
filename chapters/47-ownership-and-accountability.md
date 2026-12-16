@@ -1,5 +1,7 @@
 # အခန်း ၄၇ — Ownership နဲ့ accountability: RACI, DRI
 
+![Chapter 47 illustration](../assets/chapter-47-ownership.png)
+
 > Alert channel ထဲမှာ "disk 92%" ဆိုတဲ့ warning တစ်ခု သုံးရက် တက်နေတယ်။
 >
 > Channel ထဲမှာ လူ ၄၀ ရှိတယ်။ တချို့က 👀 emoji ပေးတယ်။ တစ်ယောက်က "ဒါ ဘယ်သူ့ service လဲ" လို့ မေးတယ်။ ဘယ်သူမှ မဖြေဘူး။

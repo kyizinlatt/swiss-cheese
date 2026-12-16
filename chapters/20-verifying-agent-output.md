@@ -1,5 +1,7 @@
 # အခန်း ၂၀ — Agent output ကို ယုံကြည်ရမလား စစ်ခြင်း
 
+![Chapter 20 illustration](../assets/chapter-20-verify-agent-output.png)
+
 > — Agent နှစ်ခု ရဲ့ ပြန်စာ ကို နှိုင်းယှဉ် ကြည့်ပါ။
 >
 > **Agent A**: "Refund bug ကို ပြင်ပြီးပါပြီ။ Tax calculation ကို ပြင်ထားပြီး test အားလုံး pass ပါတယ်။ ✅"

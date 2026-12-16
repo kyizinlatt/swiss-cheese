@@ -1,5 +1,7 @@
 # အခန်း ၂ — Swiss cheese model နဲ့ defense in depth
 
+![Chapter 2 illustration](../assets/chapter-02-defense-in-depth.png)
+
 > — Incident ပြီးလို့ meeting ခန်းထဲ ထိုင်နေကြတယ်။ Manager က ပထမဆုံး မေးတဲ့ မေးခွန်းက "ဒါ ဘယ်သူ လုပ်တာလဲ"။
 >
 > အဖြေက လွယ်တယ်။ Junior developer တစ်ယောက်က production database ကို test database ထင်ပြီး script run လိုက်တာ။ သူ့ကို သတိပေးစာ ပေးမယ်၊ "နောက် သတိထားပါ" လို့ ပြောမယ်၊ meeting ပြီးမယ်။

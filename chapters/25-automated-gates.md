@@ -1,5 +1,7 @@
 # အခန်း ၂၅ — Automated gates: CI, required checks, branch protection, merge queue
 
+![Chapter 25 illustration](../assets/chapter-25-automated-gates.png)
+
 > PR A — test အားလုံး pass၊ approve ရပြီ။ Merge။
 >
 > PR B — test အားလုံး pass၊ approve ရပြီ။ Merge။

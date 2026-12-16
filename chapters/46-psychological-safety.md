@@ -1,5 +1,7 @@
 # အခန်း ၄၆ — Psychological safety: အမှားကို ပြောရဲတဲ့ ယဉ်ကျေးမှု
 
+![Chapter 46 illustration](../assets/chapter-46-psychological-safety.png)
+
 > Standup မှာ team lead က "migration plan အိုကေတယ်နော်" လို့ မေးတယ်။
 >
 > အဖွဲ့ထဲ ရောက်တာ သုံးလပဲ ရှိသေးတဲ့ engineer တစ်ယောက်က script ထဲမှာ `WHERE` clause တစ်ခု လွဲနေသလို ထင်နေတယ်။ ဒါပေမဲ့ —

@@ -1,5 +1,7 @@
 # အခန်း ၂၇ — Security review: SAST, dependency scan, secret scan, threat modeling
 
+![Chapter 27 illustration](../assets/chapter-27-security-review.png)
+
 > 2017 မတ်လ ၈ ရက်လောက်မှာ US-CERT က Apache Struts framework ရဲ့ အားနည်းချက် တစ်ခုကို ကြေညာတယ်။ ၁၀ ရက်နေ့မှာ attacker တွေက Equifax ရဲ့ system ကို scan လုပ်နေပြီ။
 >
 > Equifax မှာ patch လုပ်ဖို့ လုပ်ငန်းစဉ် ရှိတယ်။ Vulnerability scan လည်း ရှိတယ်။ Network traffic စစ်တဲ့ စက်လည်း ရှိတယ်။

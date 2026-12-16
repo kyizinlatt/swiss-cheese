@@ -1,5 +1,7 @@
 # အခန်း ၄ — အမှား အမျိုးအစားများ
 
+![Chapter 4 illustration](../assets/chapter-04-error-types.png)
+
 > — Team ထဲမှာ အမှား သုံးခု ဒီအပတ်ထဲ ဖြစ်တယ်။
 >
 > တစ်ခုက developer တစ်ယောက်က terminal နှစ်ခု ဖွင့်ထားရင်း မှားတဲ့ terminal မှာ command ရိုက်လိုက်တာ။ နောက်တစ်ခုက deploy checklist မှာ "environment variable အသစ် ထည့်" ဆိုတဲ့ အဆင့်ကို မေ့သွားတာ။ တတိယ တစ်ခုက developer အသစ်က database index ဆိုတာ ဘာလဲ မသိဘဲ query ရေးလိုက်လို့ site တစ်ခုလုံး နှေးသွားတာ။

@@ -1,5 +1,7 @@
 # အခန်း ၄၄ — Rule ကို ဘယ်လို ဖယ်ရှားမလဲ (rule debt)
 
+![Chapter 44 illustration](../assets/chapter-44-rule-debt.png)
+
 > Technical debt ကို လူတိုင်း သိတယ် — ဟောင်းနေတဲ့ code, ကပ်ထားတဲ့ workaround, "နောက်မှ ပြင်မယ်"။
 >
 > Rule debt ကိုတော့ သိပ်မပြောကြဘူး — ဟောင်းနေတဲ့ rule, incident တစ်ခုအတွက် ထည့်ထားပြီး ဘယ်တော့မှ မဖြုတ်တဲ့ rule, ဘယ်သူမှ ဘာကြောင့် ရှိလဲ မသိတဲ့ rule။

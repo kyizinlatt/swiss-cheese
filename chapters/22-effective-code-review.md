@@ -1,5 +1,7 @@
 # အခန်း ၂၂ — Code review ကို ထိရောက်အောင်
 
+![Chapter 22 illustration](../assets/chapter-22-code-review.png)
+
 > PR နှစ်ခု ရောက်လာတယ်။
 >
 > ပထမ PR — ဖိုင် ၄၇ ခု၊ စာကြောင်း ၂,၃၀၀။ Description: "Refactor + fix bugs"။

@@ -1,5 +1,7 @@
 # အခန်း ၁၂ — Red team, devil's advocate နဲ့ "disagree and commit"
 
+![Chapter 12 illustration](../assets/chapter-12-constructive-dissent.png)
+
 > — Design review မှာ tech lead က proposal ကို တင်ပြတယ်။ အားလုံး ကောင်းတယ် လို့ ပြောကြတယ်။ Manager က "တစ်ယောက်ယောက် devil's advocate လုပ်ပေးပါ" လို့ ပြောတော့ junior engineer က ပြုံးပြီး "ကောင်းပြီ၊ ကျွန်တော် ဆန့်ကျင်ဘက် ပြောကြည့်မယ်" ဆိုပြီး အားနည်းချက် နှစ်ခု ပြောတယ်။ အားလုံး ပြုံးတယ်၊ tech lead က တစ်ခုချင်း ချေပတယ်၊ meeting ပြီးတယ်။
 >
 > တကယ်တော့ အဲဒီ junior engineer ကိုယ်တိုင် ဒီ design ကို မယုံဘူး။ ဒါပေမဲ့ "role" အနေ နဲ့ ပြောရတော့ အပြင်းအထန် မပြောခဲ့ဘူး။ နားထောင်တဲ့ သူတွေ ကလည်း "role ပဲ လေ" လို့ အလေးအနက် မထားခဲ့ဘူး။

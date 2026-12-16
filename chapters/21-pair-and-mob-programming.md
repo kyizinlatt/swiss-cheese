@@ -1,5 +1,7 @@
 # အခန်း ၂၁ — Pair programming နဲ့ mob programming
 
+![Chapter 21 illustration](../assets/chapter-21-pair-programming.png)
+
 > နှစ်ယောက် တစ်ခုံတည်း ထိုင်ပြီး code ရေးနေတယ်။ တစ်ယောက်က keyboard ကိုင်ထားတယ်။ နောက်တစ်ယောက်က screen ကို ကြည့်ပြီး "ခဏ... အဲ့ list က ဗလာ ဖြစ်ရင် ဘာဖြစ်မလဲ" လို့ မေးလိုက်တယ်။
 >
 > ဒီမေးခွန်းက PR review မှာ နှစ်ရက်ကြာမှ ပေါ်လာနိုင်တဲ့ မေးခွန်းပါ။ ဒီမှာတော့ code မရေးရသေးခင် ပေါ်လာတယ်။

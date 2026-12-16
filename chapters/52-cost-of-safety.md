@@ -1,5 +1,7 @@
 # အခန်း ၅၂ — Cost of safety: ကာကွယ်မှု များလွန်းရင်လည်း အမှားဖြစ်တယ်
 
+![Chapter 52 illustration](../assets/chapter-52-safety-cost.png)
+
 > Production မှာ payment ပျက်နေတယ်။ ပြင်နည်း သိပြီ — config တစ်ကြောင်း။
 >
 > ဒါပေမဲ့ —

@@ -1,5 +1,7 @@
 # အခန်း ၃၈ — Near-miss reporting: မဖြစ်ခဲ့ပေမဲ့ နီးခဲ့တာကို မှတ်ခြင်း
 
+![Chapter 38 illustration](../assets/chapter-38-near-misses.png)
+
 > မနက်ခင်း။ Engineer တစ်ယောက်က production database ကို ဖျက်မယ့် command ကို ရိုက်ပြီး Enter နှိပ်ခါနီး — terminal ရဲ့ hostname ကို သတိထားမိတယ်။ `prod-db-01`။ လက်ကို ပြန်ရုပ်လိုက်တယ်။
 >
 > ဘာမှ မဖြစ်ခဲ့ဘူး။ Incident မရှိ။ Postmortem မရှိ။ Alert မရှိ။

@@ -1,5 +1,7 @@
 # အခန်း ၃၃ — Change management: change freeze နဲ့ CAB ရဲ့ အားနည်းချက်
 
+![Chapter 33 illustration](../assets/chapter-33-change-management.png)
+
 > အင်္ဂါနေ့ ညနေ ၄ နာရီ — Change Advisory Board (CAB) အစည်းအဝေး။
 >
 > Agenda မှာ change request ၂၃ ခု။ အစည်းအဝေး တစ်နာရီ။ တစ်ခုကို ၂ မိနစ်ခွဲ။

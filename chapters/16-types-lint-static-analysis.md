@@ -1,5 +1,7 @@
 # အခန်း ၁၆ — Type system, lint, static analysis: "make illegal states unrepresentable"
 
+![Chapter 16 illustration](../assets/chapter-16-static-analysis.png)
+
 > — Order တစ်ခု မှာ `status` field ရှိတယ် — string။ ဖြစ်နိုင်တဲ့ တန်ဖိုး တွေ က `"pending"`, `"paid"`, `"shipped"`, `"cancelled"`။
 >
 > တစ်နေ့ developer တစ်ယောက် က `"canceled"` (l တစ်လုံး) လို့ ရေးလိုက်တယ်။ American spelling။ Code run တယ်၊ error မရှိဘူး။ ဒါပေမဲ့ cancel လုပ်ထားတဲ့ order တွေ က refund report ထဲ မပါ တော့ဘူး — report က `"cancelled"` ကို ရှာနေလို့။ သုံးလ ကြာမှ accountant က ငွေ မကိုက်မှန်း သိတယ်။

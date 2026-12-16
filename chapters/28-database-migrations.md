@@ -1,5 +1,7 @@
 # အခန်း ၂၈ — Database နဲ့ migration အန္တရာယ်
 
+![Chapter 28 illustration](../assets/chapter-28-database-migration.png)
+
 > Column နာမည် ပြောင်းတဲ့ migration — စာကြောင်း တစ်ကြောင်း။
 >
 > ```sql

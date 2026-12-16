@@ -1,5 +1,7 @@
 # အခန်း ၅၁ — One-man team + AI agents: "ဒုတိယလူ" ကို ဖန်တီးခြင်း
 
+![Chapter 51 illustration](../assets/chapter-51-solo-verification.png)
+
 > စနေနေ့ ညနေ။ ကိုယ်တစ်ယောက်တည်း ရေးနေတဲ့ app ရဲ့ payment flow ကို agent နဲ့ ပြင်ပြီးပြီ။
 >
 > Agent: "All tests pass. Ready to deploy."

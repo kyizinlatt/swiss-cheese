@@ -1,5 +1,7 @@
 # အခန်း ၃၂ — Config နဲ့ secret အမှားများ
 
+![Chapter 32 illustration](../assets/chapter-32-configuration.png)
+
 > Code ပြောင်းရင် PR ဖွင့်တယ်။ Review ရတယ်။ Test run တယ်။ Canary လုပ်တယ်။
 >
 > Config ဖိုင်ထဲက `max_connections: 100` ကို `1000` ပြောင်းရင်တော့ — dashboard မှာ ပြင်၊ save နှိပ်။ ပြီးပြီ။

@@ -1,5 +1,7 @@
 # အခန်း ၂၄ — Testing pyramid နဲ့ test အမျိုးအစားများ
 
+![Chapter 24 illustration](../assets/chapter-24-testing-pyramid.png)
+
 > Test ၁,၂၀၀ ခု ရှိတယ်။ Coverage ၉၁%။ CI အစိမ်းရောင်။
 >
 > ဒါပေမဲ့ production မှာ user တွေက checkout ကို မလုပ်နိုင်ဘူး။ Payment service က response ပုံစံကို ပြောင်းလိုက်လို့။ Test ၁,၂၀၀ ခုလုံးက payment service ကို mock လုပ်ထားတယ် — mock ထဲမှာ ပုံစံ ဟောင်းပဲ ရှိတယ်။

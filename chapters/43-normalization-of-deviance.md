@@ -1,5 +1,7 @@
 # အခန်း ၄၃ — Normalization of deviance: rule ကို တဖြည်းဖြည်း ချိုးလာခြင်း
 
+![Chapter 43 illustration](../assets/chapter-43-normalization-of-deviance.png)
+
 > ပထမ အကြိမ် CI နီနေပေမဲ့ merge လုပ်တုန်းက ရင်ခုန်တယ်။ "Flaky test ပဲ — သေချာပါတယ်"။ ဘာမှ မဖြစ်ခဲ့ဘူး။
 >
 > ဒုတိယ အကြိမ် — နည်းနည်း ပိုလွယ်တယ်။ ဘာမှ မဖြစ်ခဲ့ဘူး။

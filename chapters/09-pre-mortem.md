@@ -1,5 +1,7 @@
 # အခန်း ၉ — Pre-mortem: မစခင် "ကျရှုံးပြီ" လို့ စိတ်ကူးခြင်း
 
+![Chapter 9 illustration](../assets/chapter-09-pre-mortem.png)
+
 > — Project kickoff meeting။ Slide လှလှ၊ timeline ရှင်းရှင်း၊ team က စိတ်အားထက်သန် နေတယ်။ Manager က မေးတယ် — "စိုးရိမ်စရာ ရှိလား"။ ခဏ တိတ်သွားတယ်။ တစ်ယောက်က "အချိန် နည်းနည်း တင်းတယ်" လို့ ပြောတယ်။ ကျန်တဲ့ သူ တွေ ခေါင်းညိတ်ပြီး meeting ပြီးသွားတယ်။
 >
 > ခြောက်လ ကြာပြီး project ပျက်တယ်။ Postmortem မှာ junior engineer တစ်ယောက် က ပြောတယ် — "Payment provider ရဲ့ API က တစ်စက္ကန့် ကို request ၁၀ ခု ပဲ ခွင့်ပြုတာ ကျွန်တော် အစ ကတည်းက သိခဲ့တယ်"။
