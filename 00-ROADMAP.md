@@ -2,11 +2,12 @@
 
 > ကော်ပိုရေးရှင်းကြီးတွေနဲ့ one-man team တွေ အမှားကို ဘယ်လို ကာကွယ်ကြလဲ။
 > အထူးသဖြင့် "လူက approve လုပ်ပေမဲ့ မသိလိုက်ဘဲ မှားသွားတာ" ကို။
-> Topic တစ်ခုချင်း ဆွေးနွေးပြီး ဒီ repo မှာ ဖိုင်တစ်ခုစီ မှတ်မယ်။
+> Topic တစ်ခုချင်း ဆွေးနွေးပြီး `chapters/` ထဲမှာ စာအုပ်အခန်း တစ်ခန်းစီ ရေးမယ် (အခန်း နံပါတ် = topic နံပါတ်)။
+> ✅ = အခန်း ရေးပြီး
 > လက်ရှိ rule တွေ (global AGENTS.md, NoLa) နဲ့ နှိုင်းယှဉ်တာ Part G မှာမှ လုပ်မယ်။
 
 ## Part A: အုတ်မြစ် (ဘာလို့ မှားတာလဲ)
-1. လူက approve လုပ်ပေမဲ့ ဘာလို့ လွတ်သွားလဲ (automation bias, rubber-stamp, absence error, diffusion of responsibility) ✅ ဆွေးနွေးပြီး
+1. လူက approve လုပ်ပေမဲ့ ဘာလို့ လွတ်သွားလဲ (automation bias, rubber-stamp, absence error, diffusion of responsibility) ✅ [အခန်း ၁](chapters/01-why-approval-misses-mistakes.md)
 2. Swiss cheese model နဲ့ defense in depth (အလွှာ ထပ်ခြင်း)
 3. လူ့ဦးနှောက်ရဲ့ အားနည်းချက်များ (cognitive bias: confirmation bias, sunk cost, overconfidence, fatigue)
 4. အမှား အမျိုးအစားများ (slip / lapse / mistake / violation; reversible vs irreversible; blast radius)

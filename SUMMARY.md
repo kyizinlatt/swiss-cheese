@@ -1,0 +1,8 @@
+# Summary
+
+* [swiss-cheese — အမှားကို ဘယ်လို ကာကွယ်ကြလဲ](README.md)
+* [လမ်းကြောင်း (Roadmap)](00-ROADMAP.md)
+
+## အပိုင်း (က) — အုတ်မြစ်: ဘာလို့ မှားတာလဲ
+
+* [အခန်း ၁ — လူက approve လုပ်ပေမဲ့ ဘာလို့ လွတ်သွားလဲ](chapters/01-why-approval-misses-mistakes.md)
