@@ -38,7 +38,7 @@
 23. Approval ကို အဓိပ္ပာယ်ရှိအောင် ဒီဇိုင်းဆွဲခြင်း: approval fatigue, "what am I approving" summary, two-person rule ✅ [အခန်း ၂၃](chapters/23-meaningful-approval.md)
 24. Testing pyramid: unit / integration / e2e / contract / property-based / mutation testing ✅ [အခန်း ၂၄](chapters/24-testing-pyramid.md)
 25. Automated gates: CI, required checks, branch protection, merge queue ✅ [အခန်း ၂၅](chapters/25-automated-gates.md)
-26. AI reviewer များ (CodeRabbit, Copilot review, Claude review) ရဲ့ အားသာချက်/ကန့်သတ်ချက်
+26. AI reviewer များ (CodeRabbit, Copilot review, Claude review) ရဲ့ အားသာချက်/ကန့်သတ်ချက် ✅ [အခန်း ၂၆](chapters/26-ai-reviewers.md)
 27. Security review: SAST, dependency scan, secret scan, threat modeling (STRIDE)
 28. Database / migration အန္တရာယ်: expand-contract, backward-compatible migration, backup စစ်ခြင်း
 
