@@ -4,145 +4,128 @@
 
 > Code ပြောင်းရင် PR ဖွင့်တယ်။ Review ရတယ်။ Test run တယ်။ Canary လုပ်တယ်။
 >
-> Config ဖိုင်ထဲက `max_connections: 100` ကို `1000` ပြောင်းရင်တော့ — dashboard မှာ ပြင်၊ save နှိပ်။ ပြီးပြီ။
+> Config ဖိုင်ထဲက `max_connections: 100` ကို `1000` ပြောင်းရင်တော့ dashboard မှာ ပြင်၊ save နှိပ်၊ ပြီးပြီ။
 >
 > ဘယ်ဟာက production ကို ပိုပြောင်းနိုင်လဲ။
 
+> **[ကိုယ်တွေ့ ဇာတ်လမ်း — ဖြည့်ရန်]** Code တစ်ကြောင်းမှ မပြောင်းဘဲ config, env var ဒါမှမဟုတ် dashboard setting တစ်ခု ပြောင်းလိုက်တာနဲ့ production ပြဿနာ တက်ခဲ့တဲ့ အချိန်။
+
 ## ဒီအခန်းပြီးရင်
 
-- Config ပြောင်းလဲမှုက ဘာကြောင့် code ပြောင်းလဲမှုလောက် (ဒါမှမဟုတ် ပိုပြီး) အန္တရာယ် ရှိလဲ နားလည်မယ်။
-- Config ကို "code လို" ကိုင်တွယ်တဲ့ နည်းတွေ သိမယ်။
-- Secret နဲ့ certificate ရဲ့ အမှား ပုံစံတွေကို သိမယ်။
-- Environment ရောထွေးမှု (prod vs staging) ကို ကာကွယ်တတ်မယ်။
+- Config ပြောင်းလဲမှုက ဘာကြောင့် code ပြောင်းလဲမှုလောက် (ဒါမှမဟုတ် ပိုပြီး) အန္တရာယ်ရှိလဲ နားလည်မယ်။
+- Config ကို code လို ကိုင်တွယ်တဲ့ နည်းတွေ သိမယ်။
+- Secret နဲ့ certificate ရဲ့ အမှားပုံစံတွေကို သိမယ်။
+- Production နဲ့ staging ရောထွေးတာကို ကာကွယ်တတ်မယ်။
 
-### 32.1 Config — ပုန်းနေတဲ့ deploy
+### 32.1 Config ဆိုတာ ပုန်းနေတဲ့ deploy
 
-အခန်း ၂၉ မှာ Google SRE ရဲ့ outage အစပျိုးချက် ဇယားကို ပြခဲ့တယ် — **configuration push ၃၁%**, binary push ၃၇% နဲ့ သိပ်မကွာဘူး။ ဒါပေမဲ့ အဖွဲ့ အများစုမှာ config ပြောင်းလဲမှုက code ထက် **အလွှာ အများကြီး နည်းတယ်** —
+အခန်း ၂၉ မှာ Google SRE ရဲ့ outage အစပျိုးချက် ဇယားကို ပြခဲ့တယ်။ Configuration push က ၃၁%၊ binary push က ၃၇% ဆိုတော့ သိပ်မကွာဘူး။ ဒါပေမဲ့ အဖွဲ့ အများစုမှာ config ပြောင်းလဲမှုကို ကာကွယ်တဲ့ အလွှာက code ထက် အများကြီး နည်းတယ်။
 
 | အလွှာ | Code | Config (အများအားဖြင့်) |
 | --- | --- | --- |
 | Review | PR + approve | တစ်ခါတစ်ရံ |
-| Type check | ✅ | ❌ (string, number — ဘာမဆို) |
-| Test | ✅ | ❌ |
-| Canary | ✅ | တစ်ခါတည်း အကုန် |
-| Rollback | Deploy ဟောင်း | "ဟောင်းက ဘာလဲ" — မှတ်တမ်း မရှိ |
-| မှတ်တမ်း | Git history | Dashboard — ဘယ်သူ ဘာပြောင်းလဲ မသိ |
+| Type check | ရှိ | မရှိ (string ဖြစ်ဖြစ် number ဖြစ်ဖြစ် ဘာမဆို) |
+| Test | ရှိ | မရှိ |
+| Canary | ရှိ | တစ်ခါတည်း အကုန် |
+| Rollback | Deploy ဟောင်း ပြန်တင် | အဟောင်းက ဘာလဲ မှတ်တမ်း မရှိ |
+| မှတ်တမ်း | Git history | Dashboard၊ ဘယ်သူ ဘာပြောင်းလဲ မသိ |
 
-"ဒါ code မဟုတ်ဘူး၊ setting ပဲ" ဆိုတဲ့ ခံစားချက်က Swiss cheese အလွှာတွေကို **ကျော်ဖို့ ခွင့်ပြုချက်** ဖြစ်သွားတယ်။
+"ဒါ code မဟုတ်ပါဘူး၊ setting ပဲ" ဆိုတဲ့ ခံစားချက်က Swiss cheese အလွှာတွေကို ကျော်ခွင့် ပေးလိုက်သလို ဖြစ်သွားတယ်။
 
-Configuration error ကို လေ့လာတဲ့ Yin et al. (2011) ရဲ့ SOSP paper က commercial နဲ့ open source system တွေက misconfiguration case ၅၄၆ ခုကို ခွဲခြမ်းစိတ်ဖြာတယ်။ Parameter အမှားတွေရဲ့ ၃၈.၁–၅၃.၇% က **format ဒါမှမဟုတ် စည်းမျဉ်းကို ရှင်းရှင်းလင်းလင်း ချိုးတဲ့** illegal parameter တွေကြောင့် — ဆိုလိုတာက **စက်က စစ်လို့ ရတဲ့** အမှားတွေ။
+Yin et al. (2011) ရဲ့ SOSP paper က commercial နဲ့ open source system တွေက misconfiguration case ၅၄၆ ခုကို ခွဲခြမ်းစိတ်ဖြာထားတယ်။ Parameter အမှားတွေရဲ့ ၃၈.၁ ကနေ ၅၃.၇% ဟာ format ဒါမှမဟုတ် စည်းမျဉ်းကို ရှင်းရှင်းလင်းလင်း ချိုးထားတဲ့ illegal parameter တွေ ဖြစ်တယ်။ ဆိုလိုတာက စက်နဲ့ စစ်လို့ရတဲ့ အမှားတွေပါ။
 
-### 32.2 Cloudflare 2025 — ကိုယ်ထုတ်တဲ့ config ကိုလည်း မယုံရ
+### 32.2 Cloudflare 2025: ကိုယ်ထုတ်တဲ့ config ကိုလည်း မယုံရ
 
-2025 နိုဝင်ဘာ ၁၈ မှာ Cloudflare ရဲ့ network က နာရီအတော်ကြာ HTTP 5xx error တွေ ပြခဲ့တယ်။ Postmortem အရ —
+2025 နိုဝင်ဘာ ၁၈ မှာ Cloudflare ရဲ့ network က နာရီအတော်ကြာ HTTP 5xx error တွေ ပြခဲ့တယ်။ Postmortem အရ ဖြစ်စဉ်က ဒီလိုပါ။
 
-1. Database (ClickHouse) ရဲ့ access control ပြောင်းလဲမှုကြောင့် query တစ်ခုက **duplicate row** တွေ ပြန်ပေးလာတယ်။
-2. အဲ့ဒီ query ကနေ ထုတ်တဲ့ Bot Management "feature file" က **အရွယ် နှစ်ဆလောက်** ဖြစ်သွားတယ်။
-3. ဖိုင်ကို network ရဲ့ စက်တိုင်းဆီ ဖြန့်တယ်။
-4. Bot module က feature **၂၀၀** အထိ memory ကြိုယူထားတယ် (ပုံမှန် ~၆၀ ပဲ သုံး)။ ဖိုင်အသစ်က ကန့်သတ်ချက်ကို ကျော်တော့ **panic** — 5xx error။
-5. ဖိုင်ကို ၅ မိနစ်တိုင်း ပြန်ထုတ်တယ်။ Update လုပ်ပြီးသား node ပေါ်မှာ query run မှ data မှားတော့ ဖိုင်ကောင်း ဖိုင်ဆိုး တလှည့်စီ ဖြန့်ပြီး network က ကောင်းလိုက် ပျက်လိုက် ဖြစ်တယ် — အစပိုင်း DDoS လို့ သံသယ ဖြစ်စေခဲ့တယ်။
+1. Database (ClickHouse) ရဲ့ access control ပြောင်းလဲမှုကြောင့် query တစ်ခုက duplicate row တွေ ပြန်ပေးလာတယ်။
+2. အဲ့ဒီ query ကနေ ထုတ်တဲ့ Bot Management "feature file" က အရွယ် နှစ်ဆလောက် ဖြစ်သွားတယ်။
+3. ဖိုင်ကို network ထဲက စက်တိုင်းဆီ ဖြန့်လိုက်တယ်။
+4. Bot module က feature ၂၀၀ အထိ memory ကြိုယူထားတယ် (ပုံမှန် ၆၀ လောက်ပဲ သုံးတယ်)။ ဖိုင်အသစ်က အဲ့ဒီ ကန့်သတ်ချက်ကို ကျော်သွားတော့ panic ဖြစ်ပြီး 5xx error ပြတယ်။
+5. ဖိုင်ကို ၅ မိနစ်တိုင်း ပြန်ထုတ်တယ်။ Update လုပ်ပြီးသား node ပေါ်မှာ query run မှ data မှားတာမို့ ဖိုင်ကောင်းနဲ့ ဖိုင်ဆိုး တလှည့်စီ ဖြန့်မိပြီး network က ကောင်းလိုက် ပျက်လိုက် ဖြစ်နေတယ်။ အစပိုင်းမှာ DDoS လို့တောင် သံသယ ဖြစ်ခဲ့ကြတယ်။
 
-Remediation ရဲ့ ပထမ အချက် —
+Remediation ရဲ့ ပထမဆုံး အချက်က Cloudflare ကိုယ်တိုင် ထုတ်တဲ့ configuration ဖိုင်တွေကိုလည်း user ထည့်တဲ့ input လိုပဲ ခိုင်ခိုင်မာမာ စစ်ပြီးမှ လက်ခံဖို့ပါ။
 
-> Cloudflare ကိုယ်တိုင် ထုတ်တဲ့ configuration ဖိုင်တွေကို **user ထည့်တဲ့ input လိုပဲ** ခိုင်မာစွာ စစ်ပြီးမှ လက်ခံ
-
-ဒါ အရေးကြီးတဲ့ သင်ခန်းစာပါ။ "ငါတို့ system က ထုတ်တာ — ယုံလို့ရတယ်" ဆိုတဲ့ ယူဆချက်က **trust boundary** (အခန်း ၂၇) ကို မမြင်စေတယ်။ Config ကို ဘယ်သူ ထုတ်ထုတ် — လူ၊ script၊ pipeline၊ AI — **စစ်ပြီးမှ** သုံး။
+ဒါ အရေးကြီးတဲ့ သင်ခန်းစာပါ။ "ငါတို့ system ကိုယ်တိုင် ထုတ်တာပဲ၊ ယုံလို့ရတယ်" ဆိုတဲ့ ယူဆချက်က trust boundary (အခန်း ၂၇) ကို မမြင်အောင် ဖုံးထားတယ်။ Config ကို လူ၊ script၊ pipeline၊ AI ဘယ်သူ ထုတ်ထုတ် စစ်ပြီးမှ သုံးပါ။
 
 ### 32.3 Config ကို code လို ကိုင်တွယ်
 
 | အလွှာ | ဘယ်လို |
 | --- | --- |
-| **Git ထဲ** | Config ကို repo ထဲ သိမ်း — history, review, revert ရ |
-| **Schema** | JSON Schema, typed config class — type, range, required field |
-| **Validation** | "max_connections > 0 နဲ့ ≤ 10,000"၊ "timeout < retry_interval × retries" (field ကြား ကိုက်ညီမှု) |
-| **Fail-safe load** | Config မှားရင် **ဟောင်းကို ဆက်သုံး** — crash မလုပ်နဲ့၊ alert ပို့ |
-| **Progressive** | Config ကိုလည်း canary — region/host အနည်းငယ် အရင် (အခန်း ၂၉) |
-| **Diff ကို လူ ဖတ်ရလွယ်** | "100 → 1000 (10x)" — အပြောင်းအလဲ ပမာဏ ထင်ရှား |
-| **Limit ကို ကျော်ရင် ကိုင်တွယ်** | Cloudflare — 200 ကျော်ရင် panic မဟုတ်ဘဲ ဖိုင်ကို ငြင်း၊ ဟောင်းကို ဆက်သုံး |
+| Git ထဲ သိမ်း | Config ကို repo ထဲ ထားရင် history, review, revert ရတယ် |
+| Schema | JSON Schema ဒါမှမဟုတ် typed config class နဲ့ type, range, required field စစ် |
+| Validation | "max_connections > 0 နဲ့ ≤ 10,000"၊ "timeout < retry_interval × retries" လို field ကြား ကိုက်ညီမှု |
+| Fail-safe load | Config မှားရင် crash မလုပ်ဘဲ အဟောင်းကို ဆက်သုံး၊ alert ပို့ |
+| Progressive | Config ကိုလည်း region ဒါမှမဟုတ် host အနည်းငယ်မှာ အရင် canary (အခန်း ၂၉) |
+| Diff ဖတ်ရလွယ် | "100 → 1000 (10x)" ဆိုပြီး အပြောင်းအလဲ ပမာဏ ထင်ရှားအောင် |
+| Limit ကျော်ရင် ကိုင်တွယ် | Cloudflare မှာဆို 200 ကျော်ရင် panic မဖြစ်ဘဲ ဖိုင်ကို ငြင်းပြီး အဟောင်းကို ဆက်သုံးရမှာ |
 
-"Fail-safe load" က အထူး အရေးကြီးတယ်။ Config ဆိုး တစ်ခုက system ကို **ပျက်** စေမယ့်အစား **ပြောင်းလဲမှုကို ငြင်း** စေရမယ်။ Cloudflare ရဲ့ remediation ထဲမှာလည်း core proxy module တွေရဲ့ error condition failure mode ကို ပြန်စစ်ဖို့ ပါတယ်။
+Fail-safe load က အထူးအရေးကြီးတယ်။ Config ဆိုး တစ်ခုက system ကို ပျက်စေမယ့်အစား အဲ့ဒီ ပြောင်းလဲမှုကိုပဲ ငြင်းလိုက်ရမယ်။ Cloudflare ရဲ့ remediation ထဲမှာလည်း core proxy module တွေ error ဖြစ်တဲ့အခါ ဘယ်လို ပျက်လဲ (failure mode) ကို ပြန်စစ်ဖို့ ပါတယ်။
 
-### 32.4 Facebook 2021 — စစ်ဆေးတဲ့ tool ကိုယ်တိုင် bug
+### 32.4 Facebook 2021: စစ်ဆေးတဲ့ tool ကိုယ်တိုင်မှာ bug
 
-2021 အောက်တိုဘာ ၄ မှာ Facebook (Meta) ရဲ့ service အားလုံး နာရီအတော်ကြာ ပျက်ခဲ့တယ်။ Meta ရဲ့ engineering blog အရ —
+2021 အောက်တိုဘာ ၄ မှာ Facebook (Meta) ရဲ့ service အားလုံး နာရီအတော်ကြာ ပျက်ခဲ့တယ်။ Meta ရဲ့ engineering blog အရ ပုံမှန် maintenance လုပ်နေရင်း global backbone capacity ကို စစ်ဖို့ ရည်ရွယ်တဲ့ command တစ်ခုက backbone network ရဲ့ connection အားလုံးကို ဖြုတ်ချလိုက်တယ်။ ဒီလို command မျိုးကို တားဖို့ audit tool ရှိပါတယ်။ ဒါပေမဲ့ အဲ့ဒီ tool မှာ bug ရှိနေလို့ မတားနိုင်ခဲ့ဘူး။ Data center တွေနဲ့ ဆက်သွယ်မှု ပြတ်သွားတော့ DNS server တွေက BGP advertisement တွေကို ရုပ်သိမ်းလိုက်ပြီး internet က Facebook ကို ရှာမတွေ့တော့ဘူး။ Engineer တွေ ပြဿနာရှာဖို့ သုံးတဲ့ internal tool တွေလည်း ပျက်နေတယ်။ Remote access မရလို့ data center ကို ကိုယ်တိုင် သွားရပြီး physical security တင်းကျပ်တာကြောင့် ထပ်ကြာသွားတယ်။
 
-- ပုံမှန် maintenance အတွင်း **global backbone capacity ကို စစ်ဖို့** ရည်ရွယ်တဲ့ command တစ်ခုက backbone network ရဲ့ connection အားလုံးကို ဖြုတ်လိုက်တယ်။
-- ဒီလို command ကို တားဖို့ **audit tool** ရှိတယ် — ဒါပေမဲ့ အဲ့ဒီ tool မှာ bug ရှိလို့ မတားခဲ့ဘူး။
-- Data center တွေနဲ့ ဆက်သွယ်မှု ပြတ်တော့ DNS server တွေက BGP advertisement တွေကို ရုပ်သိမ်း — internet က Facebook ကို ရှာမတွေ့တော့ဘူး။
-- Engineer တွေ ပြဿနာ ရှာဖို့ သုံးတဲ့ **internal tool တွေလည်း ပျက်** တယ်။ Remote access မရလို့ data center ကို ကိုယ်တိုင် သွားရတယ် — physical security တင်းကျပ်လို့ အချိန်ကြာတယ်။
-
-Swiss cheese မျက်လုံးနဲ့ —
-
-- **Audit tool** = command ကို စစ်တဲ့ အလွှာ။ Bug = အပေါက်။ **Tool ကိုယ်တိုင်ကို ဘယ်သူ စစ်လဲ** (အခန်း ၁၇ — poka-yoke ကို စမ်း)။
-- **Internal tool တွေ ပျက်နေတဲ့ system ပေါ် မှီခို** = Cloudflare 2019 kill switch ပြဿနာ (အခန်း ၃၀) နဲ့ အတူတူ။
-- **Security ကြောင့် recovery နှေး** — Meta ကိုယ်တိုင် ဒါကို trade-off လို့ ဖော်ပြတယ် — နေ့စဉ် security အတွက် တန်တယ်။ Safety layer တစ်ခု (security) က တခြား layer (recovery) ကို နှေးစေနိုင်တယ် — အခန်း ၅၂ cost of safety။
+Swiss cheese နဲ့ ကြည့်ရင် audit tool က command ကို စစ်တဲ့ အလွှာပါ။ သူ့ bug က အပေါက်ပေါ့။ ဒါဆို tool ကိုယ်တိုင်ကို ဘယ်သူ စစ်လဲ (အခန်း ၁၇ မှာ poka-yoke ကို စမ်းဖို့ ပြောခဲ့သလိုပဲ)။ Internal tool တွေက ပျက်နေတဲ့ system ပေါ်မှာပဲ မှီခိုနေတာက Cloudflare 2019 kill switch ပြဿနာ (အခန်း ၃၀) နဲ့ အတူတူပါ။ Security ကြောင့် recovery နှေးသွားတာကိုတော့ Meta ကိုယ်တိုင် trade-off အဖြစ် ဖော်ပြထားတယ်၊ နေ့စဉ် security အတွက် တန်တယ်တဲ့။ Safety layer တစ်ခု (security) က တခြား layer (recovery) ကို နှေးစေနိုင်တယ် ဆိုတာ အခန်း ၅၂ ရဲ့ cost of safety ပါ။
 
 ### 32.5 Environment ရောထွေးခြင်း
 
-အန္တရာယ် အကြီးဆုံး config အမှား တစ်ခုက **"ငါ staging မှာ ရှိတယ် ထင်တာ၊ တကယ်တော့ production"** ပါ။ GitLab 2017 (အခန်း ၂၈, ၄၀) — secondary လို့ ထင်ပြီး primary မှာ command run မိတယ်။
+အန္တရာယ် အကြီးဆုံး config အမှား တစ်ခုက "ငါ staging မှာ ရှိတယ် ထင်တာ၊ တကယ်က production" ဆိုတာပါ။ GitLab 2017 (အခန်း ၂၈, ၄၀) မှာ secondary လို့ ထင်ပြီး primary ပေါ်မှာ command run မိခဲ့တယ်။
 
-ကာကွယ်နည်း (အခန်း ၁၇ poka-yoke) —
+အခန်း ၁၇ ရဲ့ poka-yoke နည်းတွေနဲ့ ကာကွယ်လို့ရတယ်။ Terminal prompt နဲ့ dashboard header ကို production မှာ အနီရောင် ထားပြီး hostname ထဲ `prod` ထည့်ပါ။ Production credential ကို default မထားပါနဲ့၊ ကိုယ့် laptop ရဲ့ `.env` ထဲမှာ production key မထားပါနဲ့။ `kubectl` context ဒါမှမဟုတ် cloud profile ကို production ပြောင်းဖို့ command သီးသန့် သုံးခိုင်းပြီး timeout နဲ့ ပြန်ပြောင်းအောင် ထားပါ။ Destructive command တွေမှာ "ဖျက်မယ့် database နာမည်ကို ရိုက်ပါ" ဆိုပြီး environment ကို ကိုယ်တိုင် ရိုက်ခိုင်းပါ (အခန်း ၂၃ က active input)။
 
-- **မြင်သာအောင်** — Terminal prompt, dashboard header ကို production မှာ **အနီရောင်**။ Hostname မှာ `prod` ထည့်။
-- **Credential ခွဲ** — Production credential ကို default မထား။ ကိုယ့် laptop ရဲ့ `.env` မှာ production key မထား။
-- **Context တမင် ပြောင်းရ** — `kubectl` context, cloud profile ကို production သို့ ပြောင်းဖို့ command သီးသန့် + timeout နဲ့ ပြန်ပြောင်း။
-- **Destructive command မှာ environment ကို ရိုက်ခိုင်း** — "ဖျက်မယ့် database နာမည် ရိုက်ပါ" (အခန်း ၂၃ active input)။
+> **[ကိုယ်တွေ့ ဇာတ်လမ်း — ဖြည့်ရန်]** Staging ထင်ပြီး production မှာ command run မိခဲ့တာ (ဒါမှမဟုတ် run ခါနီးမှ သတိထားမိခဲ့တာ)၊ ဒါမှမဟုတ် certificate/token သက်တမ်းကုန်လို့ ရုတ်တရက် ပျက်ခဲ့တဲ့ အတွေ့အကြုံ။
 
 ### 32.6 Secret နဲ့ certificate အမှားများ
 
-Secret (password, API key, token, certificate) ရဲ့ အမှား ပုံစံ —
+Secret ဆိုတာ password, API key, token, certificate တွေပါ။ အမှားပုံစံတွေက ဒီလိုပါ။
 
 | ပုံစံ | ဥပမာ | Layer |
 | --- | --- | --- |
-| **ပေါက်ကြား** | Commit ထဲ, log ထဲ, error message ထဲ | Secret scan (အခန်း ၂၇), log redaction |
-| **သက်တမ်းကုန်** | Certificate, token expire | Expiry monitoring — ရက် ၃၀/၇/၁ ကြိုသတိပေး |
-| **Rotation က ပျက်စေ** | Key အသစ် ပြောင်းပြီး service တစ်ခုက ဟောင်းကို ဆက်သုံး | Key နှစ်ခု တစ်ပြိုင်နက် လက်ခံ ကာလ (အခန်း ၃၁) |
-| **Environment မှား** | Staging key ကို production မှာ | Key prefix (`sk_live_`, `sk_test_`) + startup မှာ စစ် |
-| **Scope ကျယ်လွန်း** | Read ပဲ လိုတာကို admin key | Least privilege |
+| ပေါက်ကြား | Commit, log, error message ထဲ ပါသွား | Secret scan (အခန်း ၂၇), log redaction |
+| သက်တမ်းကုန် | Certificate, token expire | ရက် ၃၀၊ ၇၊ ၁ ကြိုသတိပေးတဲ့ expiry monitoring |
+| Rotation က ပျက်စေ | Key အသစ်ပြောင်းပြီး service တစ်ခုက အဟောင်းကို ဆက်သုံး | Key နှစ်ခုလုံး တစ်ပြိုင်နက် လက်ခံတဲ့ ကာလ (အခန်း ၃၁) |
+| Environment မှား | Staging key ကို production မှာ သုံး | Key prefix (`sk_live_`, `sk_test_`) နဲ့ startup မှာ စစ် |
+| Scope ကျယ်လွန်း | Read ပဲ လိုတာကို admin key ပေး | Least privilege |
 
-**သက်တမ်းကုန် certificate** က အထူး စိတ်ဝင်စားစရာ — ဘယ်သူမှ ဘာမှ မပြောင်းဘဲ ပျက်တယ်။ အခန်း ၂၇ ရဲ့ Equifax မှာ traffic စစ်တဲ့ စက်ရဲ့ certificate က ~၁၀ လ သက်တမ်းကုန်နေပြီး encrypted traffic ကို မစစ်ဘဲ လွှတ်ခဲ့တယ် — ဒါက outage မဟုတ်ဘဲ **အသံတိတ် layer ပျက်ခြင်း** ပါ။ ပိုဆိုးတယ် — ဘယ်သူမှ မသိဘူး။
+သက်တမ်းကုန်တဲ့ certificate က အထူးစိတ်ဝင်စားစရာပါ။ ဘယ်သူမှ ဘာမှ မပြောင်းဘဲ ပျက်သွားတာမို့လို့ပါ။ အခန်း ၂၇ က Equifax မှာ traffic စစ်တဲ့ စက်ရဲ့ certificate က ၁၀ လလောက် သက်တမ်းကုန်နေပြီး encrypted traffic ကို မစစ်ဘဲ လွှတ်နေခဲ့တယ်။ ဒါ outage မဟုတ်ဘဲ layer တစ်ခု အသံတိတ် ပျက်နေတာပါ။ ဘယ်သူမှ မသိတော့ ပိုဆိုးတယ်။
 
-ကာကွယ်နည်း —
-
-- Certificate/token တိုင်းကို **inventory** — ဘယ်မှာ သုံးလဲ၊ ဘယ်တော့ ကုန်လဲ၊ ဘယ်သူ ပိုင်လဲ။
-- **အလိုအလျောက် renew** (ACME/Let's Encrypt လို)။ Manual renew = နောက်ဆုံး ဘယ်သူမှ မမှတ်မိ။
-- Renew **fail** ကို alert — renew success ကို မဟုတ်ဘဲ "ကုန်ရက် ၁၄ ရက် အတွင်း" ကို alert (အခန်း ၂၈ "backup ရှိကြောင်း" monitor နဲ့ တူ)။
+ကာကွယ်ဖို့ certificate နဲ့ token တိုင်းကို ဘယ်မှာ သုံးလဲ၊ ဘယ်တော့ ကုန်လဲ၊ ဘယ်သူ ပိုင်လဲ ဆိုပြီး inventory လုပ်ထားပါ။ ACME/Let's Encrypt လို အလိုအလျောက် renew ကို သုံးပါ။ Manual renew ဆိုရင် နောက်ဆုံး ဘယ်သူမှ မမှတ်မိတော့ဘူး။ Alert ကိုလည်း renew အောင်မြင်တာအပေါ် မထားဘဲ "ကုန်ရက် ၁၄ ရက်အတွင်း ရောက်နေပြီ" ဆိုတာအပေါ် ထားပါ။ အခန်း ၂၈ မှာ backup ရှိမရှိကို monitor လုပ်သလိုပါပဲ။
 
 ### 32.7 Code agent နဲ့ config/secret
 
-- **Agent က `.env` ကို ဖတ်တယ်** — Agent ရဲ့ context ထဲ secret ရောက်ရင် log, transcript, ပြင်ပ service ဆီ ရောက်နိုင်တယ်။ Agent ရဲ့ workspace မှာ production secret မထားနဲ့။ Deny rule နဲ့ `.env*` ဖတ်ခြင်းကို ပိတ်ပါ (အခန်း ၁၈)။
-- **Agent က config ကို "ပြင်" တယ်** — Test fail လို့ timeout ကို တိုး၊ limit ကို ဖြုတ်။ Config ဖိုင် ပြောင်းလဲမှုကို code လို review။
-- **Agent က hardcode လုပ်တယ်** — "အလုပ်ဖြစ်အောင်" URL, key ကို code ထဲ တိုက်ရိုက်။ Secret scan + instruction။
-- **Agent ကို config schema ရေးခိုင်း** — ဒါက အသုံးဝင်တယ်။ "ဒီ config ဖိုင်အတွက် schema နဲ့ validation (range, cross-field) ရေး၊ CI မှာ စစ်"။
-- **Agent ကို environment မှားမှာ** — Agent ကို production context/credential ရှိတဲ့ shell မှာ run မနေပါနဲ့။
+Agent က `.env` ကို ဖတ်တတ်တယ်။ Agent ရဲ့ context ထဲ secret ရောက်သွားရင် log, transcript, ပြင်ပ service တွေဆီ ရောက်သွားနိုင်တယ်။ Agent ရဲ့ workspace ထဲ production secret မထားပါနဲ့၊ deny rule နဲ့ `.env*` ဖတ်တာကို ပိတ်ပါ (အခန်း ၁၈)။
+
+Agent က test fail လို့ timeout ကို တိုးလိုက်တာ၊ limit ကို ဖြုတ်လိုက်တာမျိုး config ကို "ပြင်" တတ်တယ်။ Config ဖိုင် ပြောင်းလဲမှုကို code လိုပဲ review လုပ်ပါ။ "အလုပ်ဖြစ်အောင်" ဆိုပြီး URL နဲ့ key ကို code ထဲ hardcode လုပ်တတ်တာလည်း ရှိတယ်၊ secret scan နဲ့ instruction နဲ့ ကာပါ။ Agent ကို production context ဒါမှမဟုတ် credential ရှိနေတဲ့ shell ထဲမှာ မ run ပါနဲ့။
+
+ပြောင်းပြန်အနေနဲ့ agent ကို config schema ရေးခိုင်းတာက တကယ် အသုံးဝင်တယ်။ "ဒီ config ဖိုင်အတွက် range နဲ့ cross-field စစ်တဲ့ schema နဲ့ validation ရေးပြီး CI မှာ စစ်အောင် လုပ်ပါ" လို့ ခိုင်းလို့ရတယ်။
 
 ### 32.8 ကုမ္ပဏီကြီး၊ startup၊ one-man team
 
 | | ကုမ္ပဏီကြီး | Startup | One-man team + agent |
 | --- | --- | --- | --- |
 | Config ဘယ်မှာ | Config service + Git + schema + canary | Git + schema | Git + typed config class |
-| Validation | Schema + semantic + fail-safe load | Schema | Startup မှာ validate, မှားရင် မစ |
-| Progressive config | ✅ | Flag နဲ့ | Flag နဲ့ |
-| Environment | Separate account/project, prod အနီရောင် | Separate project | Separate project, laptop မှာ prod key မထား |
-| Secret | Vault, auto-rotate, inventory | Managed secret store | Platform secret store, agent ကို ပိတ် |
+| Validation | Schema + semantic + fail-safe load | Schema | Startup မှာ validate၊ မှားရင် မစ |
+| Progressive config | ရှိ | Flag နဲ့ | Flag နဲ့ |
+| Environment | Account/project ခွဲ၊ prod အနီရောင် | Project ခွဲ | Project ခွဲ၊ laptop မှာ prod key မထား |
+| Secret | Vault, auto-rotate, inventory | Managed secret store | Platform secret store၊ agent ကို ပိတ် |
 | Cert | Auto-renew + expiry alert | Auto-renew | Platform managed |
 
 ## မှတ်ထားရန်
 
-- Config push ~၃၁% — code နဲ့ သိပ်မကွာ။ ဒါပေမဲ့ အလွှာ နည်းတယ်။ **Config = code**။
-- Config အမှား အများစု — စက်က စစ်လို့ရ (format, range)။ Schema + validation။
-- ကိုယ်ထုတ်တဲ့ config ကိုလည်း user input လို စစ် (Cloudflare 2025)။ မှားရင် **ငြင်း**၊ crash မလုပ်။
-- စစ်တဲ့ tool ကိုယ်တိုင်ကို စစ် (Facebook 2021)။ Recovery tool က ပျက်နေတဲ့ system ပေါ် မမှီခိုစေနဲ့။
-- Prod vs staging — မြင်သာ, credential ခွဲ, context တမင် ပြောင်း။
-- Secret — ပေါက်, ကုန်, rotate, environment, scope။ Cert ကုန်ရက်ကို alert။
-- Agent workspace မှာ production secret မထား။
+- Outage တွေရဲ့ ၃၁% လောက်က config push ကနေ လာတယ်၊ code နဲ့ သိပ်မကွာဘူး။ ဒါပေမဲ့ ကာကွယ်တဲ့ အလွှာ နည်းတယ်။ Config ကို code လို ဆက်ဆံပါ။
+- Config အမှား အများစုကို format, range စတာတွေနဲ့ စက်က စစ်လို့ရတယ်။ Schema နဲ့ validation ထားပါ။
+- ကိုယ်ထုတ်တဲ့ config ကိုလည်း user input လို စစ်ပါ (Cloudflare 2025)။ မှားရင် crash မလုပ်ဘဲ ငြင်းပါ။
+- စစ်တဲ့ tool ကိုယ်တိုင်ကိုလည်း စစ်ပါ (Facebook 2021)။ Recovery tool တွေကို ပျက်နေတဲ့ system ပေါ် မမှီခိုစေနဲ့။
+- Production နဲ့ staging မရောအောင် မြင်သာအောင်လုပ်၊ credential ခွဲ၊ context ကို တမင်မှ ပြောင်းရအောင် ထားပါ။
+- Secret တွေ ပေါက်တာ၊ ကုန်တာ၊ rotate ပျက်တာ၊ environment မှားတာ၊ scope ကျယ်တာကို သတိထားပါ။ Cert ကုန်ရက်ကို alert ထားပါ။
+- Agent ရဲ့ workspace ထဲ production secret မထားပါနဲ့။
 
 ## ကိုယ်တိုင် စမ်းကြည့်ရန်
 
-1. Production ကို ပြောင်းနိုင်တဲ့ config တွေ (env var, dashboard setting, config file, flag) စာရင်းလုပ်ပါ။ §32.1 ဇယားရဲ့ ဘယ်အလွှာ ရှိလဲ။
-2. App ကို config မှားမှား (ဥပမာ `max_connections: -1`) နဲ့ စကြည့်ပါ။ Crash လား၊ ငြင်းလား၊ အသံတိတ် လက်ခံလား။
-3. ကိုယ့် certificate/token တွေ ဘယ်တော့ ကုန်မလဲ — ကြည့်ဖို့ ဘယ်လောက် ကြာလဲ။ ကြာရင် inventory လုပ်ပါ။
-
+1. Production ကို ပြောင်းနိုင်တဲ့ config တွေ (env var, dashboard setting, config file, flag) ကို စာရင်းလုပ်ပါ။ တစ်ခုချင်းမှာ 32.1 ဇယားထဲက ဘယ်အလွှာတွေ ရှိလဲ။
+2. App ကို `max_connections: -1` လို config မှားနဲ့ စကြည့်ပါ။ Crash ဖြစ်လား၊ ငြင်းလား၊ ဒါမှမဟုတ် ဘာမှမပြောဘဲ လက်ခံလိုက်လား။
+3. ကိုယ့် certificate နဲ့ token တွေ ဘယ်တော့ ကုန်မလဲ ရှာကြည့်ပါ။ ရှာရတာ ကြာရင် inventory လုပ်ပါ။
 ## Sources
 
 - Beyer, B. et al. (eds.) (2018). [The Site Reliability Workbook, Appendix C: Results of Postmortem Analysis](https://sre.google/workbook/postmortem-analysis). O'Reilly.
